@@ -1,140 +1,2391 @@
 {
   "skills": {
+    "60fps-animation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3783bf5371256b4a496fb3a3ee3e345a66887dc9141091b49984e47bad822811",
+      "skillPath": "plugin-skills/web-animation-skills/skills/60fps-animation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "a-b-test-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a371feedf4cd43d1295334a652094c454e1bd73440718f6f22625e9f91efd11f",
+      "skillPath": "plugin-skills/a-b-test-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "accessibility-audit": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1e2704be3c5660aa511b25f416d15075acec4f5bcfddb41219e4897590a6530b",
+      "skillPath": "plugin-skills/accessibility-audit/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "accessibility-test-plan": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "d673679d4bb94405c9f0c772ec8520447dd37c978c42a424363766b83c6d315d",
+      "skillPath": "plugin-skills/accessibility-test-plan/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "accessible-animation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "396a43fbb461daa4cb93a2795910459ae96c82937f965906b2b84f2703aef76c",
+      "skillPath": "plugin-skills/web-animation-skills/skills/accessible-animation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "aesthetic-usability": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "eaa418d9080eb6faf98a6e468ada2587ba0e5f86413eda33dc392bda13d8f5fe",
+      "skillPath": "plugin-skills/aesthetic-usability/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "affinity-diagram": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "19fa2fec4273281ba5a929dfdf58a2a1ed72b889b7b5bb069ed2da0a8601d576",
+      "skillPath": "plugin-skills/affinity-diagram/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "afk": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "36877a032a45a6659b596031d530706c71bd062f294b8c106ad7b8b4570f542d",
+      "skillPath": "plugin-skills/afk/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "aframe-webxr": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "745296c5a74e224260fceebf81755d6f3284cc0297299e33c403f4e53d49500e",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/aframe-webxr/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "algorithmic-art": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "98fbdca08ef9b864c3625ab1172293b2b2f032dfad17b5ca1b7bf0ec67ef5009",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/algorithmic-art/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "animate": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "588a8f7b37c3f37762ad10a552a74b6d6b608c720ea00d9dd798e0d50416100a",
+      "skillPath": "plugin-skills/animate/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "animate-expo": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3cbc0a9466a1404de98bec73eb6789257556e632f82c58319308a64ff42a5771",
+      "skillPath": "plugin-skills/animate-expo/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "animated-component-libraries": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "2f526187229349d291cc682ec953ec57ba35c3f2fef6553cfde6ffb91e440514",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/animated-component-libraries/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "animation-performance": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7d30550a55e485e50e29342f2f32186f7c487a48c1f2b57fa4a7238bc2629869",
+      "skillPath": "plugin-skills/animation-performance/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "animation-principles": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f9bf5549a4511b84eeb793f36801a2dd2d4d1ca28790eeeac5ef3152a8964758",
+      "skillPath": "plugin-skills/animation-principles/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "animation-vocabulary": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1c50a737b755ff021f5216c7b89af3734ba0f9a908d0b540d3e9979f52fef3e2",
+      "skillPath": "plugin-skills/animation-vocabulary/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "animejs": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "44f9ade0880f61041c326738b3fc39dc06887f9384fc8cf344c62503c8187f21",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/animejs/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "api-anything": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "d9bc893b59a6e4c15b3a4a51a455cd7ea239cd741476dd1319d7e0861e4e1f9c",
+      "skillPath": "plugin-skills/api-anything/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "apple-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "118d450c2d6ca54fee5f56cf8883fa3231bc2d917bb8f5a3f87488162c55fac9",
+      "skillPath": "plugin-skills/apple-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "article-thumbnail": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3f7b734bdebc01f07dc5a70b69209e9408cdce40b347e5b1760e1d1ea2cc13fe",
+      "skillPath": "plugin-skills/article-thumbnail-skill/article-thumbnail/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ascii-animation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b8b5f56046c43c82c3300d46c4295014c590bc340cb9351cfbe89f41f0a8f2b7",
+      "skillPath": "plugin-skills/web-animation-skills/skills/ascii-animation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ask-emil": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e7a92fe034a4151a27fbe2fad8813ffd18a9c98d6db8689930a1fdb3a7d536f5",
+      "skillPath": "plugin-skills/ask-emil/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ask-sonner": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3d53f948bd8b19993b70d66929f70fa5ddb44bca6018e2c29f9cec6c8bf2b9cf",
+      "skillPath": "plugin-skills/ask-sonner/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "babylonjs-engine": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "989417e889df1fbc3749f0f996eebc12c392d0314fea3a385ee0b61abfdba6f5",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/babylonjs-engine/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "barba-js": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ee871c54752e84dfe5e01b1b4ad6812d7f281b53819d720abc939624964432f8",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/barba-js/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "be-ambitious": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a705e531055e4019a37181f772d0f719efe53bfbf1bd63934f08495909c8d11a",
+      "skillPath": "plugin-skills/be-ambitious/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "beautiful-article": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7e0a775e8782df33477057a0eb758993519819f8748f4e21c4b36911df2a9573",
+      "skillPath": "plugin-skills/beautiful-article/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "behavioural-analytics": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7b627a8b3867932eae9fae763cb21ccc0fbdadcae783e66d74a88575826f19cb",
+      "skillPath": "plugin-skills/behavioural-analytics/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "better-accessibility": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1da0d428695e5bc317101ee09624fea07d56a72db6ca9eee9fe166b57de6c52d",
+      "skillPath": "plugin-skills/better-accessibility/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "better-colors": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6bd97cb922230031c416da89e3e30f31856e7c397d4595c951cced9350a2e0c6",
+      "skillPath": "plugin-skills/better-colors/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "better-interface": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "42c3d2c444d69a03e6dda656da59e52c6cfafebbf322037b01dd56046e6adf24",
+      "skillPath": "plugin-skills/better-interface/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "better-layout": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1c413249d35f92934698279de5de3759ed1a5ec9b8c02f96a972fb0ecb83a95f",
+      "skillPath": "plugin-skills/better-layout/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "better-motion": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "de38d38bc135d7b8a7a6ad3e146152e140a58954e7a1f50a39af63a95a382ce2",
+      "skillPath": "plugin-skills/better-motion/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "better-typography": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4a1b00bc0f9c3c7a83f9cb94dfa67359bdd12e160afc3cd69a01c0c1f6d240ff",
+      "skillPath": "plugin-skills/better-typography/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "better-ui": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e9e9bedb426428a6f9d86927b77f14b6acc3d348a7ec9552c071bc2bfb39ca65",
+      "skillPath": "plugin-skills/better-ui/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "better-writing": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "2a1272ec964d55720f0aa7b95bf198aa488099950f52f4dbd975906438b955af",
+      "skillPath": "plugin-skills/better-writing/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "blender-web-pipeline": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a9e57513f74a0883f590a456d4fd4d1ecbb1420331188ee883500bf8dbd3f8b8",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/blender-web-pipeline/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "blueprint": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "295c9483014ec56e2c59553569eee5c2496d681a7a2a6d90bd64e44c3c705ce1",
+      "skillPath": "plugin-skills/blueprint/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "brainstorming": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a7424777b7f81e3eb9b4556d29fe233553736d8255780d3e1feea190fef61fef",
+      "skillPath": "plugin-skills/brainstorming/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "break": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "041fe26ec8552f3e9114fd21a006a91cc82f30fb7561694ab12601c0a8b42cc9",
+      "skillPath": "plugin-skills/break/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "break-ui": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "accfc40025b4cc57475bebdcef52153a1598beec2794d6f11dec5cbbd79481c9",
+      "skillPath": "plugin-skills/break-ui/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "breakdown": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1e36924ab982f0112fd7a661d0d92b6fad3d9585012b1181f7bd63a61b88d47a",
+      "skillPath": "plugin-skills/claude-animation-skills/skills/breakdown/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "build-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "78b640694e568d796dd9044256889d8b28853d98f3349dd08305ae9aeea4aaac",
+      "skillPath": "plugin-skills/build-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "built-in-browser": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "609b78c651bf2c4cfe52e5a1e4d812ab65512f78f1d3d1b9b6d4e666e371a03b",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/built-in-browser/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "bunshin": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b289ec77214f70d2a95502823570874b77d31369f042a95f63809f6cf8d87464",
+      "skillPath": "plugin-skills/genjutsu/skills/bunshin/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "business-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1e83f066f2ce779d9b33e8ed21b27d7c335e2bd6ebc9a030399cb4e3273b6163",
+      "skillPath": "plugin-skills/business-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "card-sort-analysis": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "66c10d399cdf60b9e4db767a1a6e6a7458a05d701339544c630fc24226457afc",
+      "skillPath": "plugin-skills/card-sort-analysis/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "case-study": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3b005b7832787362c3e1baee114ce776277ce59f3f504661429ba87a1a06d787",
+      "skillPath": "plugin-skills/case-study/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "cast": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "27f0eccbf33d4da88312d13d24f1ceca7d7dc11928b8bba05b0051a4b2d77a7c",
+      "skillPath": "plugin-skills/genjutsu/skills/cast/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "choreograph": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a33a7cf57eacff502f833778eed62244fb5a890bb25124dacde73bcf8716218c",
+      "skillPath": "plugin-skills/choreograph/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "chrome-browser": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "240797595e7b3f8eb70e5bb0c0299914af026cffcec4207bf9a6b01a49e8c01d",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/chrome-browser/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "click-test-plan": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "51ea240705b565e43a09d1489e11a836343aad852008937b85ef256874584371",
+      "skillPath": "plugin-skills/click-test-plan/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "color-system": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f550f81c7f2979c9d6cb54b5c7b0f19c912e5d3e84d81b4c9d392e5a588a1c4c",
+      "skillPath": "plugin-skills/color-system/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "competitive-analysis": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "8904a31fe8ede0f709e7aac94af4055ab5f0b8b60ec8d38b46f4ca2646836113",
+      "skillPath": "plugin-skills/competitive-analysis/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "component-spec": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "803eed873263ca345baa5e67fc5f0148e6131ac47d94645a4c2092e640d94667",
+      "skillPath": "plugin-skills/component-spec/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "computer-use": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "903bbe8af60e6981bcf31401768cc38d18f5878d370b9ed21ec0b22f157c1551",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/computer-use/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "concept-selection": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "86bc9d8afc5649e2a679c850c70ca6d866e196d782bab634fe3e7523b2517120",
+      "skillPath": "plugin-skills/concept-selection/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "content-strategy": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e5b0f768febaeaeed81b2f4e9aa418e345fdadad20640bcad10bf7b20c606a8f",
+      "skillPath": "plugin-skills/content-strategy/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "conversational-ux": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "46b29b1ab70af49d7763b32908c435558e4306853cada645e99740cbd38c5f39",
+      "skillPath": "plugin-skills/conversational-ux/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "critique-affordance": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "65ce7ac344fb051b53aa61a19226eb565d9ffef19b024070766123de2b69f1bd",
+      "skillPath": "plugin-skills/critique-affordance/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "critique-brand-consistency": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "18fe69016a34b504782c0e0de2df27d423fae3db21c98469e0338c5fba59496d",
+      "skillPath": "plugin-skills/critique-brand-consistency/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "critique-color": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "98f7a23a5d9d814afcc478113b7f9ab219d37be1db241297c79f946ed9ceb8da",
+      "skillPath": "plugin-skills/critique-color/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "critique-composition": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ffe2ee6f78400bb1f1e18aba066af4dd6f1699c4ba08ddfc0c0d6202d2cf43d1",
+      "skillPath": "plugin-skills/critique-composition/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "critique-information-density": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "d542f26e8d9526904c181a1e4c082caa676a88285f3a54bd56812c9977a1fee4",
+      "skillPath": "plugin-skills/critique-information-density/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "critique-typography": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "63e2435049402ba7f6e0746f55677b9367b9ae635ba0ce9768e453172a27a0c1",
+      "skillPath": "plugin-skills/critique-typography/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "critique-visual-hierarchy": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "18463307244656a17d8829e5789f69334edaefffb463ef52e3ac0917b4dc705d",
+      "skillPath": "plugin-skills/critique-visual-hierarchy/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "dark-mode-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a04e8eb924c96d387b374cd0307037c4e15b90587301fdb193b9ecc25bf473f4",
+      "skillPath": "plugin-skills/dark-mode-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "data-visualization": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c6f41dedf0215a92caada13ff01202396a8c121cc8f778075b85b657b7f68ab4",
+      "skillPath": "plugin-skills/data-visualization/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "deep-research": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4fc964f9dd0f41549fa96fedc078cfb6ef4517292923396f2cfce33c6f03c7ce",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/deep-research/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-brief": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "47984b594c2538c2613d74507d869d2db0fce843f6ef84e02aacf2e365206b9e",
+      "skillPath": "plugin-skills/design-brief/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-critique": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ccc56c3edfd85c1dd92f3f37a4914a05d442f3f8fb1fafc379d3a5132b1867fc",
+      "skillPath": "plugin-skills/design-critique/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-debt-audit": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b95e755885cf41e146dd0cf8ceb2687b9a4c1262a4ace4f452faed20dc04d833",
+      "skillPath": "plugin-skills/design-debt-audit/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-impact-reporting": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "bbc205509b07ecda458c8051c34fa7091fc4bcb64c5f1c770744c3b0e9328c94",
+      "skillPath": "plugin-skills/design-impact-reporting/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-negotiation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "8953a9ccebb6ac96ba4045c772a7301d627b04b038542240c512f03d57d58963",
+      "skillPath": "plugin-skills/design-negotiation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-principles": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3dfae603ac622b1341a3fc4b813e0b384f2c688b1b106de12b6c4acfce09d313",
+      "skillPath": "plugin-skills/design-principles/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-qa-checklist": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "be16d83357782d903e6302f64c2cddc1514f85865f7c55dc06303a2c8cfa8d46",
+      "skillPath": "plugin-skills/design-qa-checklist/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-rationale": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f0aec48c342a38bde4ffff649d4f25f3257f54fc0a53201c73bc26c27107d2e2",
+      "skillPath": "plugin-skills/design-rationale/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-review-process": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f85e6c2ded7401389b07e15acb0ba9b0719ed23422dc68e0de60493fdcb048a9",
+      "skillPath": "plugin-skills/design-review-process/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-sprint-plan": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4fc2c3ad7d695eb4a77cc2c1da58db503c2194db944d440f9a5906707d8485e4",
+      "skillPath": "plugin-skills/design-sprint-plan/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-system-adoption": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "208c18195a36e99033e17815fd2baa4096ce1b62d507f6436788532fea404b9c",
+      "skillPath": "plugin-skills/design-system-adoption/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-system-governance": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "71d6347ab9eca5793bf50d78135e74b4e3342d211168b57cef62ec2d238cd6a7",
+      "skillPath": "plugin-skills/design-system-governance/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
     "design-taste-frontend": {
-      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
-      "computedHash": "b10eab0a9684cd09cf34c31ef04a3bf530a5f4404422f9c520d42372d670c7fc",
-      "skillPath": "skills/taste-skill/SKILL.md",
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
-      "via": "."
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "9212053d2e305edc1cd6c94870f057b5c09b7c056822f898f13f6cec99e1c4ea",
+      "skillPath": "plugin-skills/design-taste-frontend/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-token": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3dbc113828d4d8fdc470873124306877421b4b264406420f10814709c6e6a0d0",
+      "skillPath": "plugin-skills/design-token/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "design-token-audit": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "20f801fafe2c11f22437206440bceca240ea04a745918f1f9843a10a4fbfbe2c",
+      "skillPath": "plugin-skills/design-token-audit/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "diagnosing-superpowers": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "44d0295c3d59d6418f80c96e40d8e7b7ece99513ab6e63e5d04b1cf87cc5bbab",
+      "skillPath": "plugin-skills/diagnosing-superpowers/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "diary-study-plan": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6c034f200009bd95402256261561e0d09410acca706fd67eb1d78a761ae56c93",
+      "skillPath": "plugin-skills/diary-study-plan/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "dispatching-parallel-agents": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "d799e464fdfb0edc80b3b7ad7cce03e64ee07fc5db231c988688a81438503659",
+      "skillPath": "plugin-skills/dispatching-parallel-agents/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "docs": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "375f3ae3fceac088b1db328d6d2137f75b46cb0542e2c9695c32ef3a072bef10",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/docs/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "documentation-template": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "0c79a16fe23a0f9915b8b18a6f9fba3d0a1478e3c306efb51486cf0297bbcc8c",
+      "skillPath": "plugin-skills/documentation-template/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "docx": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b9c21d8491360ff62aa88dc8d3aee1eadedbeb4629c3d7e26149ae3939dfac3d",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/docx/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "doherty-threshold": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "901705109bed9a39b1f8d77d622f7648686fe2782331ad17e65b3a84ed12f1dc",
+      "skillPath": "plugin-skills/doherty-threshold/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "download-audio": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "aea5cc329ee877e1bb5b626ec8bdb755b5695ebd2e6731d6ec21257e33fa5445",
+      "skillPath": "plugin-skills/download-audio/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "editorial-film-edit": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "020b145c731892f4eed2cd03e498b7edb072624554bbb39b42f62c17c0b9e708",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/editorial-film-edit/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "emil-design-eng": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "8c563f971b37710a80a95b88d5f2ea6758b3ec4b66ec15f5bb41850830e8f5ed",
+      "skillPath": "plugin-skills/emil-design-eng/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "empathy-map": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "fec9e73cac5e993cb5da0b6e8299f62c80e5d748251e2ea99532b0e5583b66ee",
+      "skillPath": "plugin-skills/empathy-map/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "engine": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "cb838675be7119661782a3893c24890e58d23cda28e58a3d3a252f8e3f60a2ca",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/engine/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "error-handling-ux": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f810f7aafa8fd8442bde18550039dfd820a19edf84e6084251194fa2a1c9d521",
+      "skillPath": "plugin-skills/error-handling-ux/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "executing-plans": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "58b364f6e3f64602c7cfd0b34ceaad9de95d41fe7e4b46b274843ba19fc01ccc",
+      "skillPath": "plugin-skills/executing-plans/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "experience-map": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1db2071135cb168775bfd4fe2acb874206863c0667ea904aa604b29f14886876",
+      "skillPath": "plugin-skills/experience-map/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "explain-interface": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "21ac62910306392f1ba935a1fd1d80dfd87e4ba0d83fefcfc3206043fd8d2c2e",
+      "skillPath": "plugin-skills/explain-interface/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "fast-anything": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ce2a3a722e8bfab3a14fb363f05cf0eea0474e6f2757041c7ee2c9b56d10d100",
+      "skillPath": "plugin-skills/fast-anything/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "feedback-patterns": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "fdd954c641fda1c508794e2e16d11499a1a15c10cb82b0a50a4d742c80a98264",
+      "skillPath": "plugin-skills/feedback-patterns/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "figma-designer": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7dd0425720ec529650af8fc6840eb7c02ae1721dd895dcfbc68b4c741658f607",
+      "skillPath": "plugin-skills/figma-designer/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "find-animation-opportunities": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6912a27a684feba9dd220349940d8a44e0d7b720cab71042f268a7ed93bf4bab",
+      "skillPath": "plugin-skills/find-animation-opportunities/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "finishing-a-development-branch": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7e24d821d45b8f10773edd9f1a4be2fac90eedae4f8fc8e70e34e27e44d3f3c0",
+      "skillPath": "plugin-skills/finishing-a-development-branch/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "fitts-law": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a3e0668796c1b007d94afb2da9c80f9f769188da47e9e94046fa5c7719e82233",
+      "skillPath": "plugin-skills/fitts-law/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "form-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "683cb7a36df743692c625e3ceb6bb9f8ce2e43423cfcb40afb9925b37082738c",
+      "skillPath": "plugin-skills/form-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "framer-motion": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ef372efcc35d83667bc303dfe3bd835f0d8859402353d3a222d23a0c8c0a4273",
+      "skillPath": "plugin-skills/framer-motion-skill/skills/framer-motion/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "generate": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ab7ae83de22c02faeda79951ec24f2ce06daf67f10bc614abf010b59b11e21f9",
+      "skillPath": "plugin-skills/generate/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gesture-patterns": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "aec6648a2654b74494b78190652ff0eac32e6a6a8111dc59c065d23ab1e3e097",
+      "skillPath": "plugin-skills/gesture-patterns/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gestures": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f17aa90d244bed37d09a608f9b8f58cd7a8dd6b9ff1a06fe2217f6f242c624f7",
+      "skillPath": "plugin-skills/gestures/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "glassmorphism": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "52c31c76c1ce3c52485ed43c3dc36796c833972a0f916215392c2b611209a2dc",
+      "skillPath": "plugin-skills/web-animation-skills/skills/glassmorphism/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "google-workspace": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a82006263ccde5f11b909e620658f939d383fd5f1156944e9a02225b18be1006",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/google-workspace/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gpt-image-2": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "51d57ae03f93f1b16e06b398c4d00de2f4c746cfd1221d0c2a3f96f4bb143ff1",
+      "skillPath": "plugin-skills/gpt-image-2/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "graph": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "92926d98e6cdd13dbe2094333aac9ac24ccf4623284af98aaa27dd55e0dfdeda",
+      "skillPath": "plugin-skills/claude-animation-skills/skills/graph/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "graphify": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "50e3c2b21a20047dbc0833fedca3b668a50a9bcae84cb4029f8d05abf050a6fe",
+      "skillPath": "plugin-skills/graphify/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "588e97fa7db2418b7dccec55971f1f4f8c54bdf96549c5cef59ee19f77b8f97c",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-3d": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f87a00a6107645a0117569a0909a980a24f41fb109805d7dbed3b33fee6ce3f5",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-3d/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-canvas": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "72e5f8647c57607d180f5ed02b9e59f61375eee179c09f2b730bd763695efad3",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-canvas/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-core": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "0fbb9f20490dbc5f0f96ed0e4bc2fbaa5bf652fac307acdea01ff8c5651eb816",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-core/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-custom-ease": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "dceadb07fcea8b09bacb4e196340468ca8d8f0b6a4da2152181fbb46a52ff8b9",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-custom-ease/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-devtools": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f495ae7cc077675af6a2314d1b3b2527afd60b3fcbc85a6cec2e687626a4ffb1",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-devtools/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-draggable": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6b32633d60ab247201283aad9ed2364c0d6c206fcd42d0f7038ab4905f95a0af",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-draggable/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-effects": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "89259374b7235afef4e6596d5d635f5b2b93196be5961625f37c865d85029371",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-effects/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-flip": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "d24b489acb1e3b00afd57b81d5fd7a347b0c82d94a0d5475d68e5413e65f8e1c",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-flip/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-framework": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "705702433cac1409a7235ec0f311979468a0bff09dfc548ef33013e6dc2255ba",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-framework/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-performance": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "278b1565a8f3778ba651e92ebdc440f10327efc773a3021fc669bcb8ae7673f0",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-performance/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-physics": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "341762baa2f7dca16b38188cc73ecfb43f694717d53362b51cdf03436f2f3ab3",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-physics/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-scroll": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5e349953043eccffe63f5c102dbee20a026f6568ee86101474963c8ac3104c7f",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-scroll/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-scroll-smoother": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "60fa705b0b4bf0fecdbf56395e6402f35c991850c7838d9a714e713b6a8577bf",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-scroll-smoother/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-scrolltrigger": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "10d2eccd5795f0d825df997898e88cd016f6f53227da1e757939e92d82b54430",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/gsap-scrolltrigger/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-svg": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "9b571b8431ddbbde782ab20d8f1d889aff321b22b15649270a6dd089f2f1c0ef",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-svg/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-text": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "766e391c7c9b86c6b45a79e136abf4c9c09dcc0e201444b08c83b4a4125d06e0",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-text/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-timeline": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "073aeb098d243944c9c684def070066cdbb86bd73cb4c01a4a3db97749352685",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-timeline/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-utils": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f1a10e8207beb574c90e392e5f4427468c74d0d84f844837d1e37bbb2703c19a",
+      "skillPath": "plugin-skills/claude-gsap/skills/gsap-utils/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "gsap-web": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "acd6638268c8bf2d9b0eb935472659dfbc0f072a5237d486e462235b32045177",
+      "skillPath": "plugin-skills/web-animation-skills/skills/gsap-web/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "handoff-spec": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5343bc6ba7ae1f3b8547fcaa6c8925ef166c3db48b5222c74ceaabe11636552f",
+      "skillPath": "plugin-skills/handoff-spec/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "hands": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4e1b1cdaf09f3963865a704f12125866ce72a712ee249e4060a4a6584867488e",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/hands/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "heuristic-evaluation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "0fffd830cdbdb8807363173506b34e6c856844cfa0d503f144c63282f1d265b8",
+      "skillPath": "plugin-skills/heuristic-evaluation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "hicks-law": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "092ca063116e44075f072b109c5a179257a6ce938721d7cadedc5f049e1635ae",
+      "skillPath": "plugin-skills/hicks-law/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "icon-system": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "75fc280629892379def5b03807f724f070e414ec93fef3f5078c534db0d5e616",
+      "skillPath": "plugin-skills/icon-system/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ideagram": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7216017efe1cdb311fb9127ddded0e8903271b31fd04cf50c120a6e7ebb99263",
+      "skillPath": "plugin-skills/ideagram/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "illustration-style": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "397d27de067f053ab8fef804eb4881c65fdec9234b6ed401adb55e71c9579861",
+      "skillPath": "plugin-skills/illustration-style/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "import-memory": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5601ac1e013008ee9ced0e607714b89974366aad8d30aa2c5f6886a766dcc1b9",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/import-memory/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "improve-animations": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "59a9e59e5c4dee0ee2adc9f3fe5663f5f22e0f96fdae5f727812f84c0ae89c54",
+      "skillPath": "plugin-skills/improve-animations/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "information-architecture": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "072cd213ecb30ad7aed7c3d2e4b7b3db904a9932b4460a6c60220122cab99725",
+      "skillPath": "plugin-skills/information-architecture/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "interface-review": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "77008a18d758ea6f18f72f650b3dde6f71522bedfa349d25d548ed5f0b9c3e5a",
+      "skillPath": "plugin-skills/interface-review/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "interfaces-that-feel": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "11ca91d961a5186f47e6579aa3b31f85d82ea97a38dece93ae4a56a2e8d56f00",
+      "skillPath": "plugin-skills/interfaces-that-feel/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "interview-script": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "141ed72fe15942d8cb5c982c667816255d5b645ef61ef589e1b39d0b2c1ae72e",
+      "skillPath": "plugin-skills/interview-script/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "jakobs-law": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4714ee8f51d3e07ac78f99cf66c718647b04c29d47e2f64e52d696b2086366de",
+      "skillPath": "plugin-skills/jakobs-law/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "jobs-to-be-done": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "831a915c4e74e154272f02742bfe4986e48fbe38fa3e6fce654bd40d14ca207b",
+      "skillPath": "plugin-skills/jobs-to-be-done/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "journey-map": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6cc9c0c200ffeb395b6dc5d643b50a72a6c199b403d013e23a6ca008d29cc150",
+      "skillPath": "plugin-skills/journey-map/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "js-animation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "18e86c7da8fecd4b474ea46e1c18d57e349e7030ae4f94367d8e547a84f13d32",
+      "skillPath": "plugin-skills/JS-Animation-Webpage/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "kb-retriever": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "76ee45af3e69c69aa2f81c5bf1bf523fbe4ab75b7e279239ef68942f48237ef8",
+      "skillPath": "plugin-skills/kb-retriever/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "landing-page-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "98fa8463d5fc56f969d52f24512366d66655271080cb67b43ca0790d8e951bc6",
+      "skillPath": "plugin-skills/landing-page-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "lavish": {
-      "commit": "952b80866d6076773667e1b2ff2abe22eb79fd97",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "70cc3775fd9619f383d152fc949346a010c8317a336a5205671adb4aae3e0c61",
-      "skillPath": "skills/lavish/SKILL.md",
-      "source": "kunchenguid/lavish-axi",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/lavish/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "law-of-closure": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5167fc136ac5ad52bf7281eafc95b24346870977ee92a48947a80d93d187556c",
+      "skillPath": "plugin-skills/law-of-closure/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "law-of-common-region": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "653b1f2124b9ff3df104d89aa9627e92b6c87814948f537ac0782e9c43527609",
+      "skillPath": "plugin-skills/law-of-common-region/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "law-of-continuity": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c44eff1a985825c3086a1cb3b0bb331a64d5acc767d5985a7893ed74945c382d",
+      "skillPath": "plugin-skills/law-of-continuity/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "law-of-figure-ground": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "08cff0675204a935cc64df0420bdcd52b766fbdc2bcc31c31bddd47877293123",
+      "skillPath": "plugin-skills/law-of-figure-ground/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "law-of-proximity": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5c9a354e8205d6de0c9a2a06faa4b9ed9427b10ea1d5afdff9152708d97e0e78",
+      "skillPath": "plugin-skills/law-of-proximity/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "law-of-similarity": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "779ae9c09a715382152cfce8fa459b2bad90762ca8b1fcd2e36aa0632edfc1fb",
+      "skillPath": "plugin-skills/law-of-similarity/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "layout-grid": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3f8d20682ee56171e2b112674442033c7d20cb9264580a1b428f5b84f8c07aa5",
+      "skillPath": "plugin-skills/layout-grid/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "learn-taste": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "edaec540d02abdad48727b7d769574d0ee42e79304826c899a7aba90ef0197c1",
+      "skillPath": "plugin-skills/learn-taste/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "lemo-opuscar": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5bacd1b5b158501bae3cd00d1492a9bd9437c45096c6a5d21235f3b767520835",
+      "skillPath": "plugin-skills/lemo-opuscar/plugin/skills/lemo-opuscar/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "lightweight-3d-effects": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "055ee1819fdea067337076c54bd378c38ab48c7c43f4bc9a78aa6c479b6cebb6",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/lightweight-3d-effects/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "loading-states": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "84670507ec9ceebb3411a57e202a939073d29b7035ef2b8f63a23982c2256a64",
+      "skillPath": "plugin-skills/loading-states/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "localization-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3ba2a150217590d04ec29414a25fe95119e2c7ebb0207f76006995cf77f07915",
+      "skillPath": "plugin-skills/localization-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "locomotive-scroll": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c5d1ce3f60f2f090d23bd1db3aba64771770f1c76e8b9cad15af049b49dd76e8",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/locomotive-scroll/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "lottie-animation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1d3c9dac2ff3e7e54f1fb5a622ed5667992efab37966256a1906276d86b254b9",
+      "skillPath": "plugin-skills/web-animation-skills/skills/lottie-animation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "lottie-animations": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "fd15f9bdf4fc749b57dd0179e2a2a8b2b98eb6245375bac10f28da0ecc9ac1e1",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/lottie-animations/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "map-route": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ecd929932a8b3377d431809d798479924f38086078fdf3e26f0f9549014fbaf6",
+      "skillPath": "plugin-skills/claude-animation-skills/skills/map-route/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "metrics-definition": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "890ebe604c5b57a8a15a20fd46751e49a342b1fb29b32e2b35abb1374ee9991b",
+      "skillPath": "plugin-skills/metrics-definition/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "micro-interaction": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "35fe04bed325e1f7cdbf7d25e7327f33b868b854a999eaa0d523a0899331d071",
+      "skillPath": "plugin-skills/web-animation-skills/skills/micro-interaction/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "micro-interaction-spec": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f99f80f87d9e26f8412f384f0cca109eee448b306fab81ee7b04fa6880dea853",
+      "skillPath": "plugin-skills/micro-interaction-spec/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "millers-law": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "66406bbe7fbf9b039cbb337bf3d9943a51e9f8c87d8b01a9551f70b268abf9a8",
+      "skillPath": "plugin-skills/millers-law/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "minimalistic-graphics": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1e6490a7d51fc0274466f4b4e2469985a2a82732625f8228dee4d2f6e0e3e3f4",
+      "skillPath": "plugin-skills/claude-animation-skills/skills/minimalistic-graphics/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "mobile-native": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "2141766c0a370128cbee3dc004d3f254a411e54f8352e154e73b040e52070e38",
+      "skillPath": "plugin-skills/mobile-native/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "modern-web-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "53699f8407228421027c32879e181a8257c9ce2fd2dc1f536fdbd668f724f0d0",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/modern-web-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "morning": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "840e68d6a2c4b9cb9b50f39f6f97119cb066f36916d9492ddf9f6131b698287c",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/morning/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "motion-dev-animations": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b0bdfeedc07db6494a35f07cc55c0e9f22fce2fa6252f43b8abb0fd825bc9527",
+      "skillPath": "plugin-skills/motion-dev-animations-skill/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "motion-framer": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "2e05ad07a17ba0a77a65653e2e6994ca33e6e59cff0a3a09fcd45d6a4976a6ea",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/motion-framer/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "motion-ref": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "da61d28718f7bed61f3624f709e8717219e8fdfa0086b7a774259fa86017d0c2",
+      "skillPath": "plugin-skills/motion-ref-skill/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "motion-showreel": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "85f3a49486c095794c3463103e944df0368a7b1c6721fcd9038d7dc9670929ac",
+      "skillPath": "plugin-skills/motion-showreel/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "motion-system": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e9492fe3b1e056d47b0cfd34c64657a3191b6475234b4ce0ad69bdab322c0637",
+      "skillPath": "plugin-skills/motion-system/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "naming-convention": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "644287dea4075fc6caceac4614ebd806a78ee3886486b799922cd3db478f705a",
+      "skillPath": "plugin-skills/naming-convention/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "navigation-patterns": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "8c3621a27652067dc10159e7013ce436f01db7e3b6b873491fdd950c353a6ba2",
+      "skillPath": "plugin-skills/navigation-patterns/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "new-style": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "fb1185f89996bf62afde3a5d3a3716e3e0b5b8a140e4e429227f431491ff5918",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/new-style/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "north-star-vision": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ffa2c56c9dfd57ce44b95cb60007712882fef04536d463c6f61f5fdeba108bab",
+      "skillPath": "plugin-skills/north-star-vision/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "novamira": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1fcc745e6d85c554be4bab4856ba807317693eaec97d373b77797386fc8ce8d9",
+      "skillPath": "plugin-skills/novamira/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "onboarding-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5c2bdb7ffcfa7ba09d903ee4b01f69d9a7218e781573c690b9f06542cea823c8",
+      "skillPath": "plugin-skills/onboarding-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "opportunity-framework": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "03b7a1d7274821782a3f91db690d457e6a5c353d5e52ec320cd5794eeaab653d",
+      "skillPath": "plugin-skills/opportunity-framework/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "page-transition-animation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "23248658c4bbae44a1a11a66a350dffd2cb97a20ebca20dca9369ec63365ef78",
+      "skillPath": "plugin-skills/web-animation-skills/skills/page-transition-animation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "paint": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "032c86f69260657529f8588ad48a85b84b5a6bf09588c8e0a3c40a90b41432ef",
+      "skillPath": "plugin-skills/genjutsu/skills/paint/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "papercraft": {
-      "commit": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "0f9cda0c6b2456fe0d9e063134800acdc0bef305e3fd297182414da2156606dc",
-      "skillPath": "skills/papercraft/SKILL.md",
-      "source": "xikhar/papercraft",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/papercraft/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "parallel-concepts": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "0c18cf5cda93c1eb9516cbb11b3fb900955e66aa6f7e1f9f79df57e0ba9c0152",
+      "skillPath": "plugin-skills/parallel-concepts/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "pattern-library": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "674f68781b03aef0b550ff65110b3870ed84d9f1ccb30701f9bad15223f7e997",
+      "skillPath": "plugin-skills/pattern-library/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "pdf": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c9c58ce1e1c334d4beb50dfe97aee27aee1d074aed17b3aa1df03b8982028200",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/pdf/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "peak-end-rule": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e52061f6ab63b531f3cf6a0304631c2dfacc9e00ef04978c98689702a35af485",
+      "skillPath": "plugin-skills/peak-end-rule/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "pick-ui-library": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c5d418c22e298c1c85856dc838190ec366782c0b476752dfae71d32ae8342cd5",
+      "skillPath": "plugin-skills/pick-ui-library/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "pixijs-2d": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "42de8dbd49fa5a43377230ad2297f49947de390df54ee03dae389cc92ebafb1d",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/pixijs-2d/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "platform-conventions": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4c96d7b3376baf6016a678fb65db0449c2b3cc7565c9ec9080bdcbc8867a4167",
+      "skillPath": "plugin-skills/platform-conventions/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "playcanvas-engine": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f7dfb20517fb388cccce8f9da36f8892fa9af7f235013ab572cc1fa59d58851b",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/playcanvas-engine/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "playwright-cli": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "07653b0a10112fcbf395c2226249876c8fa53dde17413d430a55b8705d30798e",
+      "skillPath": "plugin-skills/playwright-cli/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ponytail": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
+      "skillPath": "plugin-skills/ponytail/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ponytail-audit": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "20dca08a5d047285c61702d496317eb84f501bbd573a45f3c8f93fdb3cecde4c",
+      "skillPath": "plugin-skills/ponytail-audit/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ponytail-debt": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6bcafbbd5d7ab3c09fbe1b040c2c8f3d0aae3c7e6e24339be253af354ab5cacd",
+      "skillPath": "plugin-skills/ponytail-debt/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ponytail-gain": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "8dc7d5a5314e0720ff2e2b740486314b4607765181ede820f6b7e86a3d5fd814",
+      "skillPath": "plugin-skills/ponytail-gain/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ponytail-help": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "decfe28950443ddc04cf06badab1ebe325d149bc7dccdd3ce43ff8be27d92103",
+      "skillPath": "plugin-skills/ponytail-help/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ponytail-review": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "fe7b781db99ce79d931cdc798b3fbccd84b82538de4a3fc5f6d9d466946d1458",
+      "skillPath": "plugin-skills/ponytail-review/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "pptx": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1c4836974f2f8a3eaf4fd7715275d7b4a2a1972b66834932e83f4a19d6f294b7",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/pptx/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "presentation-deck": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "09bc874e1849767fb8003373247c4f65ed9051fe19db8030cf02682ddeec34b6",
+      "skillPath": "plugin-skills/presentation-deck/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "prototype": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c9b2890f9c5f4cff4e05d097549dd633c3f17db3c7378b5b7baa823c9f220bf2",
+      "skillPath": "plugin-skills/prototype/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "prototype-strategy": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c867ff1cefff168765e2055a9e878143d1d70babde4c34a38c7de3d328094944",
+      "skillPath": "plugin-skills/prototype-strategy/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "qual-quant-triangulation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "189bc91789dca085c3bfdc48a23189b095d20660a2222d386fc6ed93776c8f64",
+      "skillPath": "plugin-skills/qual-quant-triangulation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "react-spring-physics": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "62fefe6d8415029918493525a1ae26eefcb581a7e6a50a7d0cfc0049383f6f33",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/react-spring-physics/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "react-three-fiber": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b459a2f891d1d93032e6c69a11f9bced82a27044ee89122f540fdb9de39d900e",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/react-three-fiber/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "readable-measure": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "80e7e3c950b3e94a092c2816baa1ea3e0be4b7fdadd70ddf03dfba27752c9bef",
+      "skillPath": "plugin-skills/readable-measure/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "receiving-code-review": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "528d336858d6f7d22cfcb887a249409ce682cb7d37a939cb15a82f2576a35876",
+      "skillPath": "plugin-skills/receiving-code-review/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-best-practices": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "a3fa3a2e4dec900c3d77face87276c75888da901cf65f4c3ce5581ce7880f521",
-      "skillPath": "skills/remotion-best-practices/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-best-practices/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-captions": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "b0270878c592f069a7aa1b1a14f7479307a736840475de99ed03648c9800efca",
-      "skillPath": "skills/remotion-captions/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-captions/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-create": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "56c2b59c524e14be3bb0ab188dc23563907064cd1e51bdec6f014764abfe2e6f",
-      "skillPath": "skills/remotion-create/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-create/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-docs": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "63810291ce38e4caef87069419752affca4b71c94624e9075a0c1c438a53f580",
-      "skillPath": "skills/remotion-docs/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-docs/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-elements": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "d128d27c75edb55d4977cf0873a578a3bb216a8b45d1e9c76322b931a1e864c6",
-      "skillPath": "skills/remotion-elements/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-elements/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-interactivity": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "b939d11f80513eefa3a1a89b2edc1beb63393191cc532af580fe9220f0b6f762",
-      "skillPath": "skills/remotion-interactivity/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-interactivity/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-license": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "5d3a19b97bd660a9385e73449a8c299da29b04d7e586fffcc79d674cc2739b68",
-      "skillPath": "skills/remotion-license/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-license/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-maps": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "bcb653aec4ce88a78be94718d5234aeec95abfde4b1a652a4b88b1bc55ce2915",
-      "skillPath": "skills/remotion-maps/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-maps/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-markup": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "d5dd87088812ca411ca3f081358bb3462ea999a7fc356ebefacfa2620b2e450e",
-      "skillPath": "skills/remotion-markup/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-markup/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-multimedia": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "ec31ec0e8abc753ad4970e7cb02a0902c97604d63654ad1aec198cf38145e78c",
-      "skillPath": "skills/remotion-multimedia/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-multimedia/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-render": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "de172a6218f6361927f19ad200fc5a58c3a9a60429b4bcf891d7f608dd8d5247",
-      "skillPath": "skills/remotion-render/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-render/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-saas": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "ce21a1372a75a85aa5283e163b6b080c204a091522dd9e284675d40656960692",
-      "skillPath": "skills/remotion-saas/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-saas/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-studio": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "10de2ae3b62ebe39c78f9afed012b1829baeba2982522f359f705c2e0de14b5b",
-      "skillPath": "skills/remotion-studio/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-studio/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     },
     "remotion-upgrade": {
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
       "computedHash": "66fa41fe8d56f3ebf5bd0edc5933e87f73df19d09d12d063bd35193bc4336fa7",
-      "skillPath": "skills/remotion-upgrade/SKILL.md",
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
-      "via": "."
+      "skillPath": "plugin-skills/remotion-upgrade/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "remove-animations": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "22491898575c9eed57fc1add66a072bfb5ed2cc946289c54f41c3d10b6be4204",
+      "skillPath": "plugin-skills/remove-animations/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "replicate": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f696f1317a3caa4bcbd27ae8c87273ed7d926f41eb4e9af0ebc9f23880de2b6b",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/replicate/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "requesting-code-review": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "32bcc25e8c3315d0150f646ee0067c9d4bfbc7719c34012db9c202e17cce8a14",
+      "skillPath": "plugin-skills/requesting-code-review/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "research-repository": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "84e412e40fd1576ba9fb6c261b969560579ede799d0220dea809acc94709894f",
+      "skillPath": "plugin-skills/research-repository/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "responsive-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "af203889e9adda3a7961b247a12e71b258d3156caadb79bd5e7ed8af3d9d3a39",
+      "skillPath": "plugin-skills/responsive-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "review": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e7f9c49b862e835d0e8005e339f5a3acdb3f476e6f36f73b741b52fdaec5eb49",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/review/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "review-animations": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f3c25b26369923340e82b181569cdcca7e803a2f19600cfdca85d559f92e6e8f",
+      "skillPath": "plugin-skills/review-animations/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "rive-interactive": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "209caf217ba29fc4dce30abdf1b71252ea4781040bdf17d9121923adf759eb2f",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/rive-interactive/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "scroll-craft": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c58aa541b8af7bd1c70754b3e6b41e65f8119c6144e2dca4c9b0ea18c1ffa176",
+      "skillPath": "plugin-skills/scroll-craft/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "scroll-mesh-survey": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a33a12953c7e04a560fc9fd56e7ca83b88067b58e377a8a4d73afce5c78f9bbd",
+      "skillPath": "plugin-skills/scroll-mesh-survey/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "scroll-progress-timeline": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "655b5642928dcea84c0af82451d3529deeab98bcd9fba060932f2cd2929402d2",
+      "skillPath": "plugin-skills/scroll-progress-timeline/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "scroll-reveal-libraries": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "8a4c8747b4b0181fff11c365150bdcb2ee68b68673761046b768e2f6877fec87",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/scroll-reveal-libraries/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "scroll-scrubbed-object-handoff": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e3dfff29594e8fe2485b72490dc158f907297805f318d4dfd6c55a9591e2aed5",
+      "skillPath": "plugin-skills/scroll-scrubbed-object-handoff/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "scroll-scrubbed-visual-sequence": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "59f4790741896332dbf7580d65c19bc53d31dd1ffc093162d00efc04fc3222a2",
+      "skillPath": "plugin-skills/scroll-scrubbed-visual-sequence/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "scroll-world-storytelling": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6587379aa49ae8972bba02f10e3091b191c953f22ff77c6ff792e06aa0aac8dd",
+      "skillPath": "plugin-skills/scroll-world-storytelling/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "search-ux": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a805cf99be0c3909fed781dac1b134194ccb5d5f24ada0952dd9a4b2fdba4c4b",
+      "skillPath": "plugin-skills/search-ux/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "serial-position-effect": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ef74f0450b12bddb5f878cfbd74058464a3fedefeccddef32ab59e8a2601b072",
+      "skillPath": "plugin-skills/serial-position-effect/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "service-blueprint": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f04a0f1f78b3409159c4c659ff4eea8d1be6ae98356a6b23645a9b8c6a80b371",
+      "skillPath": "plugin-skills/service-blueprint/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "shaders-cursor-ripples": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "93eb795a2a03926a1cf7d9db1c8540a58f5bebab7d01ace675d89d5d98267ca7",
+      "skillPath": "plugin-skills/shaders-cursor-ripples/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "skill-creator": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "9c453c813ef56e0be002d94fcfb66acf9786ddd5cfbdfd1958d4dc343b9b7d85",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/skill-creator/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "sound": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "579220b3799094df948589324b09b4c38f443432994293a07b0bf7193ada7188",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/sound/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "spacing-system": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b2b0e0c85bae270f40829ca43b27be5e5518c649abdc47482bb162a1105d12d3",
+      "skillPath": "plugin-skills/spacing-system/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "spline-interactive": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3b76bd078d732b911e7bccfe96dd3f0a965440fab3cda5a14ce643b0f54d2f47",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/spline-interactive/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "stakeholder-alignment": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a2131b0c85537ea3f9d2478f767b237901b935be95f8264f9f2079566e1b22f7",
+      "skillPath": "plugin-skills/stakeholder-alignment/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "state-machine": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e6f7c4cdc7a36599522f8edcde757d07ca1da658181de2b9f32a4223ccad5b62",
+      "skillPath": "plugin-skills/state-machine/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "stick-figure": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f171689399948f42119fa6ab41af301896af1c2ad317ba8ffbf592a61c645fb6",
+      "skillPath": "plugin-skills/claude-animation-skills/skills/stick-figure/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "story-animator": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "86c1a6e119137a1e7d2cab85fb85f01298b44e04071325eaad614b3e120180c3",
+      "skillPath": "plugin-skills/story-animator/skills/story-animator/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "style-70s-poster": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "45c15cf2597c5db237987bce99552e8e2ccdf6e6fe1f74ca8e41423b0c7605e6",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/style-70s-poster/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "style-comic": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "094abab9adeaefcffb5921d99b3f5885846bdcaa193d3a0d1a497ae24920bcbd",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/style-comic/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "style-paper-cutout": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6f85fb4cee85891a052a8e30c9f33924d0f20b427998fb427fcd5e5170a64dab",
+      "skillPath": "plugin-skills/drawn-by-code/.claude/skills/style-paper-cutout/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "subagent-driven-development": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "da0ad5e635b6ff70c2b6dbf25e51ae6ca1cad6beebfc61a791195675468c492e",
+      "skillPath": "plugin-skills/subagent-driven-development/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "substance-3d-texturing": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7d70efa36425994696221471aef2cfad0540d93bc6aa2bab7fa525715d27befe",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/substance-3d-texturing/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "summarize-interview": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7962e1c1e0631b7a232bed274b382e10c63a40ec1632e2d1e23824fe9d021269",
+      "skillPath": "plugin-skills/summarize-interview/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "survey-design": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7b9618a2d030573cbc34f56b55aac8ce1871507900f473bb4c163793820042e2",
+      "skillPath": "plugin-skills/survey-design/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "svg-animation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "cfcf1a801009db1ee4d5141c749acbf6c5eff23534610c4ac3c87c16580809df",
+      "skillPath": "plugin-skills/web-animation-skills/skills/svg-animation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "systematic-debugging": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "79ff0583175346e39431b0dc713b223edd1bd7a7ea2b6c8b78b2fb9a3fed6782",
+      "skillPath": "plugin-skills/systematic-debugging/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "task-observer": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "dc651403e926218498a38056881fcc29ac00c406690783f41b37d03feb461ce7",
+      "skillPath": "plugin-skills/task-observer/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "tastemaker": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "793c8153bac52cf4d5d6bab37b241c3beb8e8657028884219e82ddc03911cdfd",
+      "skillPath": "plugin-skills/tastemaker/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "team-workflow": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "978c703646852d6e0d37d9526ef7c7d4e4c574769770bef80636231fa6458458",
+      "skillPath": "plugin-skills/team-workflow/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "teslers-law": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "92f3d3dad3cb13baeda90fd47538775211682d8096a67c558ce832a8bfb334cb",
+      "skillPath": "plugin-skills/teslers-law/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "test-driven-development": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "2782702b2cf69ace085ed30d067b6f8bfd2d777ad51770fc5bdae9cb5c1b5c04",
+      "skillPath": "plugin-skills/test-driven-development/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "test-scenario": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "79e2f543e30230646516cf15bbd19543d91825d09ae00b5bebdf0e155384739b",
+      "skillPath": "plugin-skills/test-scenario/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "theme-factory": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "41bee6f800f551daab9ee9f3a05f49d85301ceab499a5c830512757408171abb",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/theme-factory/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "theming-system": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "50c18972e2f751ba480254c8032fd27679071d69b2873fd2223c7f53ad2a2f68",
+      "skillPath": "plugin-skills/theming-system/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-animation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "2686d953e17a59121254760b34b3af59c861a29fac28cd5f40f9b054e916ccfb",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-animation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-asset-pipeline": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "9187f3f4ccb4961ed13a903a351e8acc84fd3a8fb270d303b38d88f951f4797e",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-asset-pipeline/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-fundamentals": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "268a79c9d3f35bd7deffc65293f4bd1bcc141b496c69b0f67e9886fc28def4b2",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-fundamentals/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-geometry": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4762a54ba7a32357b80135b0c33cca56cccfb708c1e23d2f8aabd3bd8acc8a95",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-geometry/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-interaction": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "160f06e61488f74734eaf75ef51e8a55624777e3ffa3d6a0fd4f325813ceff87",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-interaction/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-lighting": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "025264a0e58480fe4a573391d8e7cba119f45ea1a35643a8d938fa44cc8df42e",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-lighting/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-loaders": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "9947526431eff5a4e0b3f813ad1c701daf50cbdfeb3c50d116af697e87e8bdbd",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-loaders/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-materials": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "138b23dd0b365bc6ee2f20eebcf1fcfb426b6acaeeda18c57c88039f8628d9aa",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-materials/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-performance": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "edc078cf2cb729eb4a808ee3c202f4bdbda40a0beb6e34f2cf7b1f5003f11783",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-performance/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-postprocessing": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "d64cfe3bd54fe32a7267aa833bdfb320504747576ddc96500e44767792720e86",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-postprocessing/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-react-three-fiber": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "68a27f2c540653a732e8339b35a51d135fc26acbd9a4258e02cc301e2290f594",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-react-three-fiber/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-shaders": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4ba49c86b4233fb1fb4321509fd7baefaf05fa139c6ce6090a8ef5096616f38d",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-shaders/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-textures": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c9d53239206d8d152de16bfa630760f289616c86c43b47e94599be3b19c32d05",
+      "skillPath": "plugin-skills/threejs-skills/skills/threejs-textures/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "threejs-webgl": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "30fd8428b0c7eff6a725a42a9aee9c39e3c319cd95f2557a1bbbe8ade1baefb3",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/threejs-webgl/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "thumbnail-designer": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e238a179b2c3448910a8bb758a95b8df5e9df7286480c8e432cd833edc3d185f",
+      "skillPath": "plugin-skills/thumbnail-designer-skill/skills/thumbnail-designer/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "thumbnail-generator": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "233a0a37c7e8ffdf0a4c936c69e0c233f6337ea7454a2d41069d265875492a11",
+      "skillPath": "plugin-skills/thumbnail-generator/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "typography-scale": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "61f0458e6a23207bdb10aba692c54532493093ca2f88f76093de0c897855cc63",
+      "skillPath": "plugin-skills/typography-scale/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "upskill": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4fbebf3823e52e1515645f560cad8ed16e3ad63fd8c741d771f1c5851f497cf7",
+      "skillPath": "plugin-skills/upskill/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "usability-test-plan": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "cf41462df1db3509f3a6a8a8218472a95ffd43edd887e96596621dbf34bfe875",
+      "skillPath": "plugin-skills/usability-test-plan/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "user-flow-diagram": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b16eddb74cc548e817faf46c241f2ceb29bccf38c15fdbc9c55131d672c571a6",
+      "skillPath": "plugin-skills/user-flow-diagram/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "user-persona": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "08a1b2d8b029364e6439ccc1ae21a908bd2d114b458f127bd749cc4c5aa07f21",
+      "skillPath": "plugin-skills/user-persona/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "using-git-worktrees": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b69324cb5e5ba5b846fc2ae2811616008dc6f19858245100e472713190d4c9e4",
+      "skillPath": "plugin-skills/using-git-worktrees/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "using-superpowers": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "6a9104fac7e16c3cec2bc118943aefd331cac35b4cfabd427cea4dc16337c6a5",
+      "skillPath": "plugin-skills/using-superpowers/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "ux-writing": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "31631bd17b5aa86221d1a58a2a08b0005f663b329b73295c3086a829bce15f99",
+      "skillPath": "plugin-skills/ux-writing/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "variant": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "9e37b7199cbb585cf6019cd66ee4dfa4abcf5ce27948fe0ccdcc98ca3705fa38",
+      "skillPath": "plugin-skills/variant/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "verification-before-completion": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "09b0e3a4689c1c38a3b8fc6ef57a1d4165aa33c0013d546dbde9dd348941a319",
+      "skillPath": "plugin-skills/verification-before-completion/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "version-control-strategy": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4cf88e6a76ed4bedede0a0df4c8a9e8980c0d5dc958aaea75368de7b6865f67c",
+      "skillPath": "plugin-skills/version-control-strategy/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "video-thumbnail": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "96713f34aaf33f555b7475fa1de92ba80e4e1e496d667956f08ebce482c67cca",
+      "skillPath": "plugin-skills/claude-video-thumbnail-skill/skills/video-thumbnail/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "visual-hierarchy": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "587a321ecba609102957251f39bd4cc1ddfcbce551466a589c14f9f0898156f6",
+      "skillPath": "plugin-skills/visual-hierarchy/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "von-restorff-effect": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5e5a54f19f8285cffafbd17933aaafeaf379c33a941aedd8f175e75f20d290e0",
+      "skillPath": "plugin-skills/von-restorff-effect/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "web-artifacts-builder": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "d8a352241c78d6135c5e8e6331760f3d4d035419c6a99f4de284e5165e47408f",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/web-artifacts-builder/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "web-design-engineer": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c8fcbb8fa6b93cb47a1dec38c300489a2eb10b2874dc1a03e0e69163cf8b40d2",
+      "skillPath": "plugin-skills/web-design-engineer/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "web-designer": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5dc34bf67122776e3faddb84223b7ce45c707e3628d160fdc81bf710f116774f",
+      "skillPath": "plugin-skills/web-designer-plugin/skills/web-designer/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "web-video-presentation": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "37632c3d19c047ff0eb7b3e7c3159c0adad9c040554f52cf4d3324a42ae3df9d",
+      "skillPath": "plugin-skills/web-video-presentation/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "web3d-integration-patterns": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7955433c872ee18a3deebec879aa79d1057a660fc2f9a78fa9ca0f6e002cbef7",
+      "skillPath": "plugin-skills/claudedesignskills/.claude/skills/web3d-integration-patterns/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "website-builder-setup": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "8bc734d3012b4fd17e040be6f3bd31e004b48df73c5dd64056f5d0b2dfbe9f07",
+      "skillPath": "plugin-skills/website-builder-setup/website-builder-setup/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wireframe-spec": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1ea6a01aede70b9fd177e8a4241bc923da1663c589e9b6f2ea37712b6644ea23",
+      "skillPath": "plugin-skills/wireframe-spec/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "woocommerce-finalize": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "abd5e131ac6ad9d97897d9edbba7b9c5e343c6422b267ef3d0bcf79c5540e9f4",
+      "skillPath": "plugin-skills/woocommerce-finalize/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "woocommerce-plugin-dev": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a23dc8f9bb9aa1a3cdd7c00b557f49d9ed4df66065f35dfd890704a61bfda1bd",
+      "skillPath": "plugin-skills/woocommerce-plugin-dev/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "woocommerce-upgrade-safety": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "43a1894144ac66f3f91423d1d4059d5b6588cd255444218b3247dae09f567097",
+      "skillPath": "plugin-skills/woocommerce-upgrade-safety/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wordpress-router": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "38c8306f4a1a783055131391de8ee956134273533380133262034f86f8b6355b",
+      "skillPath": "plugin-skills/wordpress-router/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-abilities-api": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "c7b0245d9707c34fa008b8d6acc8601e9f36b8074a8bb515be8296c8f0cc43e9",
+      "skillPath": "plugin-skills/wp-abilities-api/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-abilities-audit": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "3a968133ec9e55b84ac091abcd35c3d329a7f63c774402f9e91f3f0818aac7df",
+      "skillPath": "plugin-skills/wp-abilities-audit/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-abilities-verify": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "1c4f7a479d29789dc72b960aceb1b238157f81f780f5ced52e3867b5dc75e9b9",
+      "skillPath": "plugin-skills/wp-abilities-verify/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-block-development": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "4cb32f4b4627616678039607e05431153788c196f5283b7d2139dc411caa1edb",
+      "skillPath": "plugin-skills/wp-block-development/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-block-themes": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "12c5c07c469da8cd3d980ae077ca62b75cc5f41418a81d150d944ce4366c06c8",
+      "skillPath": "plugin-skills/wp-block-themes/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-env": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b9f3bb16fe4edf5dc509703c140fa9616254d30c141360268569fee974a9918d",
+      "skillPath": "plugin-skills/wp-env/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-interactivity-api": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "7cdfd7b88cbba003b955a0e721c260875ff89699c1ecefac5c688a38cf73547c",
+      "skillPath": "plugin-skills/wp-interactivity-api/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-patterns": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "b0fd869647b9df77d6cfacf96b0a748cc7adb6aae01818a26abd219f09f69573",
+      "skillPath": "plugin-skills/wp-patterns/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-performance": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "86a5cd8d634b60870eaacccf3cada1537caf00c3fa5ff015f06b47423baea755",
+      "skillPath": "plugin-skills/wp-performance/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-phpstan": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "67cc775b1b54f0bd882443909810b59fbc51a44ab757acf3b143aed7b3ca43f1",
+      "skillPath": "plugin-skills/wp-phpstan/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-playground": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a0f5d58a72805328378fa6ae74ea40b7253d52681748cd8ee9ce92b2c916f9a9",
+      "skillPath": "plugin-skills/wp-playground/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-plugin-development": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "dbfe220976e2eec5dc90aef6163a873e2cea000bbe007de44d1f7949a4cf4ee6",
+      "skillPath": "plugin-skills/wp-plugin-development/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-plugin-directory-guidelines": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "d8da545c30a48ed02a7b40f38cf60a71672aa721293f57493768ff35512e836b",
+      "skillPath": "plugin-skills/wp-plugin-directory-guidelines/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-project-triage": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "e8dc1979ef22c9b8b94856a0f49d2c47bba7e3d519b34290de366cc02f67ccba",
+      "skillPath": "plugin-skills/wp-project-triage/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-rest-api": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a043a646817a302c5d5602b78acd1ceb0f583d93bdd3bf74b97f4eee9ccf5432",
+      "skillPath": "plugin-skills/wp-rest-api/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wp-wpcli-and-ops": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "86e51372f1454a5c90d33bb51a49b27eccd98c26ce7f09be8fe4df6e049292f3",
+      "skillPath": "plugin-skills/wp-wpcli-and-ops/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "wpds": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "a05ae1d12d083ac3ed85ab50dfabdcab6d437cc87ecda2378bef6eb1aedb25db",
+      "skillPath": "plugin-skills/wpds/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "write-swift": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "aba96f69500a765c53e6230e036aacaf1e98f81d5eefd1a15d10d6706dd27b97",
+      "skillPath": "plugin-skills/write-swift/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "writing-plans": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "ef082ddb5354d736059397133b3682e8a0c85c57906affe47c9da354cbb7c91e",
+      "skillPath": "plugin-skills/writing-plans/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "writing-skills": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "50d87a4c2c6a9d60156ccfdbe844e0a11678968157e494a8a8c02377c273483a",
+      "skillPath": "plugin-skills/writing-skills/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "xlsx": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "5100b54957a73ce2cb55933b224a483793f5f71555a181f287f43f94a9c1e149",
+      "skillPath": "plugin-skills/synced/55c3f8fc-b7c5-49dd-a246-e3f7d3c0aea2_f322280c-1265-431a-8194-4de0a236aaff/xlsx/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "zach-d-films": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "182a7d7477320972fb7fe779e57ab3493a336adbc9be632201f0fe56d91394a0",
+      "skillPath": "plugin-skills/claude-animation-skills/skills/zach-d-films/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
+    },
+    "zeigarnik-effect": {
+      "commit": "4f2fca57df55ee98a92d4301a70d20ce24484dc3",
+      "computedHash": "f0e08b7bead7ed7e1059fdf3f47df9b57dbb16a826686bf60b2ee5cf293ba685",
+      "skillPath": "plugin-skills/zeigarnik-effect/SKILL.md",
+      "source": "zlo-bor/agent-skills",
+      "sourceType": "github"
     }
   },
   "version": 2
