@@ -1,0 +1,212 @@
+{
+ "ABC-xiaoxuan/award-level-web-design": {
+  "repo": "ABC-xiaoxuan/award-level-web-design",
+  "url": "https://raw.githubusercontent.com/ABC-xiaoxuan/award-level-web-design/HEAD/examples/screenshots/09-echo-desktop-demo.png",
+  "alt": "演示",
+  "score": 1.6,
+  "type": "image/png",
+  "bytes": 111127,
+  "file": "ABC-xiaoxuan__award-level-web-design.jpg",
+  "still": "ABC-xiaoxuan__award-level-web-design.jpg"
+ },
+ "Eronred/designspec": {
+  "repo": "Eronred/designspec",
+  "url": "https://raw.githubusercontent.com/Eronred/designspec/HEAD/site/og.png",
+  "alt": "designspec",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 147205,
+  "file": "Eronred__designspec.jpg",
+  "still": "Eronred__designspec.jpg"
+ },
+ "arla6ka/design.how": {
+  "repo": "arla6ka/design.how",
+  "url": "https://raw.githubusercontent.com/arla6ka/design.how/HEAD/assets/lime.webp",
+  "alt": "Lime: a banking app's home screen with a balance, one glowing Add button and a s",
+  "score": 0.0,
+  "type": "image/webp",
+  "bytes": 41772,
+  "file": "arla6ka__design.how.jpg",
+  "still": "arla6ka__design.how.jpg"
+ },
+ "beyondtahir/beyondartist": {
+  "repo": "beyondtahir/beyondartist",
+  "url": "https://raw.githubusercontent.com/beyondtahir/beyondartist/HEAD/assets/showcase/front/ideas-dont-behave.jpg",
+  "alt": "Ideas don’t behave — expressive purple and orange mixed-media poster",
+  "score": 1.9,
+  "type": "image/jpeg",
+  "bytes": 292118,
+  "file": "beyondtahir__beyondartist.jpg",
+  "still": "beyondtahir__beyondartist.jpg"
+ },
+ "byadityaraj/designmd": {
+  "repo": "byadityaraj/designmd",
+  "url": "https://raw.githubusercontent.com/byadityaraj/designmd/HEAD/examples/stripe.jpg",
+  "alt": "Stripe",
+  "score": -0.25,
+  "type": "image/jpeg",
+  "bytes": 56840,
+  "file": "byadityaraj__designmd.jpg",
+  "still": "byadityaraj__designmd.jpg"
+ },
+ "ckryptickunal/OpenDesigner": {
+  "repo": "ckryptickunal/OpenDesigner",
+  "url": "https://raw.githubusercontent.com/ckryptickunal/OpenDesigner/HEAD/brand/kit/readme/works-in.png",
+  "alt": "Works in Claude Code and the Claude app, ChatGPT and Codex, Cursor, GitHub Copil",
+  "score": -0.05,
+  "type": "image/png",
+  "bytes": 25617,
+  "file": "ckryptickunal__OpenDesigner.jpg",
+  "still": "ckryptickunal__OpenDesigner.jpg"
+ },
+ "diegomarino/tui-design": {
+  "repo": "diegomarino/tui-design",
+  "url": "https://raw.githubusercontent.com/diegomarino/tui-design/HEAD/docs/img/gallery.png",
+  "alt": "The gallery page the skill builds: selectors for design, variant, state, size, t",
+  "score": 1.95,
+  "type": "image/png",
+  "bytes": 97716,
+  "file": "diegomarino__tui-design.jpg",
+  "still": "diegomarino__tui-design.jpg"
+ },
+ "evidence-codes/loom": {
+  "repo": "evidence-codes/loom",
+  "url": "https://raw.githubusercontent.com/evidence-codes/loom/HEAD/docs/media/portfolio-now-scroll.gif",
+  "alt": "Scrolling through the redesigned portfolio",
+  "score": 2.95,
+  "type": "image/gif",
+  "bytes": 795555,
+  "file": "evidence-codes__loom.gif",
+  "still": "evidence-codes__loom.jpg"
+ },
+ "feimacode/open-design-agent-kit": {
+  "repo": "feimacode/open-design-agent-kit",
+  "url": "https://raw.githubusercontent.com/feimacode/open-design-agent-kit/HEAD/docs/screenshots/examples/gamified-app.png",
+  "alt": "Gamified habit-tracking mobile app, three phone frames",
+  "score": 1.95,
+  "type": "image/png",
+  "bytes": 292850,
+  "file": "feimacode__open-design-agent-kit.jpg",
+  "still": "feimacode__open-design-agent-kit.jpg"
+ },
+ "gregkozakiewicz/roast-my-design-system": {
+  "repo": "gregkozakiewicz/roast-my-design-system",
+  "url": "https://raw.githubusercontent.com/gregkozakiewicz/roast-my-design-system/HEAD/assets/report-full-dark.jpg?v=10.2.2",
+  "alt": "The full diagnosis report for vercel/ai-chatbot in dark mode: a fixed side panel",
+  "score": -3.0,
+  "type": "image/jpeg",
+  "bytes": 775938,
+  "file": "gregkozakiewicz__roast-my-design-system.jpg",
+  "still": "gregkozakiewicz__roast-my-design-system.jpg"
+ },
+ "jmlweb/storybook-vrhythm": {
+  "repo": "jmlweb/storybook-vrhythm",
+  "url": "https://raw.githubusercontent.com/jmlweb/storybook-vrhythm/main/storybook-vrhythm.jpg",
+  "alt": "Vertical rhythm overlay example",
+  "score": 1.9,
+  "type": "image/jpeg",
+  "bytes": 230677,
+  "file": "jmlweb__storybook-vrhythm.jpg",
+  "still": "jmlweb__storybook-vrhythm.jpg"
+ },
+ "justskill-ai/justskill-design": {
+  "repo": "justskill-ai/justskill-design",
+  "url": "https://raw.githubusercontent.com/justskill-ai/justskill-design/HEAD/docs/justskill-demo.gif",
+  "alt": "justSkill in motion: a prompt is copied into the agent, the agent designs the sc",
+  "score": 4.9,
+  "type": "image/gif",
+  "bytes": 3353155,
+  "file": "justskill-ai__justskill-design.gif",
+  "still": "justskill-ai__justskill-design.jpg"
+ },
+ "kimsh-1/deck-factory": {
+  "repo": "kimsh-1/deck-factory",
+  "url": "https://raw.githubusercontent.com/kimsh-1/deck-factory/HEAD/docs/media/hero.gif",
+  "alt": "deck-factory in motion",
+  "score": 0.3,
+  "type": "image/gif",
+  "bytes": 6800910,
+  "file": "kimsh-1__deck-factory.gif",
+  "still": "kimsh-1__deck-factory.jpg"
+ },
+ "marcosnovo/unslop-design": {
+  "repo": "marcosnovo/unslop-design",
+  "url": "https://raw.githubusercontent.com/marcosnovo/unslop-design/HEAD/assets/refil-mapa.gif",
+  "alt": "Refil map screen, fix by fix: spacing, color, price, then the station card becom",
+  "score": 2.65,
+  "type": "image/gif",
+  "bytes": 1094315,
+  "file": "marcosnovo__unslop-design.gif",
+  "still": "marcosnovo__unslop-design.jpg"
+ },
+ "nolangz/pixel2motion": {
+  "repo": "nolangz/pixel2motion",
+  "url": "https://raw.githubusercontent.com/nolangz/pixel2motion/HEAD/docs/gifs/claude-horizon.gif",
+  "alt": "Claude Horizon logo motion preview",
+  "score": 4.9,
+  "type": "image/gif",
+  "bytes": 152210,
+  "file": "nolangz__pixel2motion.gif",
+  "still": "nolangz__pixel2motion.jpg"
+ },
+ "oil-oil/oil-ui": {
+  "repo": "oil-oil/oil-ui",
+  "url": "https://raw.githubusercontent.com/oil-oil/oil-ui/HEAD/assets/readme/proof-mona-lisa.webp",
+  "alt": "风格对比页：同一个《蒙娜丽莎》特展页面的三种设计方向，分别是三十厘米、号外 1911 和晕涂",
+  "score": -0.1,
+  "type": "image/webp",
+  "bytes": 109066,
+  "file": "oil-oil__oil-ui.jpg",
+  "still": "oil-oil__oil-ui.jpg"
+ },
+ "senlindesign/proof": {
+  "repo": "senlindesign/proof",
+  "url": "https://raw.githubusercontent.com/senlindesign/proof/HEAD/docs/images/style-minimal.png",
+  "alt": "Minimal",
+  "score": 1.75,
+  "type": "image/png",
+  "bytes": 158666,
+  "file": "senlindesign__proof.jpg",
+  "still": "senlindesign__proof.jpg"
+ },
+ "seungdori/web-stylebook-mcp": {
+  "repo": "seungdori/web-stylebook-mcp",
+  "url": "https://raw.githubusercontent.com/seungdori/web-stylebook-mcp/master/docs/example-throughline-hero.png",
+  "alt": "A landing-page hero an AI agent composed using web-stylebook-mcp — a bespoke fee",
+  "score": -0.75,
+  "type": "image/png",
+  "bytes": 436236,
+  "file": "seungdori__web-stylebook-mcp.jpg",
+  "still": "seungdori__web-stylebook-mcp.jpg"
+ },
+ "sva-admin/sv-academy-prom-design": {
+  "repo": "sva-admin/sv-academy-prom-design",
+  "url": "https://raw.githubusercontent.com/sva-admin/sv-academy-prom-design/HEAD/demo/without-skill.png",
+  "alt": "",
+  "score": -0.1,
+  "type": "image/png",
+  "bytes": 315912,
+  "file": "sva-admin__sv-academy-prom-design.jpg",
+  "still": "sva-admin__sv-academy-prom-design.jpg"
+ },
+ "vmc-inner-circle/k-style-ui-ux": {
+  "repo": "vmc-inner-circle/k-style-ui-ux",
+  "url": "https://raw.githubusercontent.com/vmc-inner-circle/k-style-ui-ux/HEAD/docs/images/family-trip.jpg",
+  "alt": "가족여행 PRD로 만든 화면",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 158147,
+  "file": "vmc-inner-circle__k-style-ui-ux.jpg",
+  "still": "vmc-inner-circle__k-style-ui-ux.jpg"
+ },
+ "yckonnnnn/zack-design-skills": {
+  "repo": "yckonnnnn/zack-design-skills",
+  "url": "https://raw.githubusercontent.com/yckonnnnn/zack-design-skills/HEAD/examples/before-after/preview-before.png",
+  "alt": "改前：紫蓝渐变、居中、6 行标题、emoji 图标、三张等宽卡片",
+  "score": 1.75,
+  "type": "image/png",
+  "bytes": 728847,
+  "file": "yckonnnnn__zack-design-skills.jpg",
+  "still": "yckonnnnn__zack-design-skills.jpg"
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "coverhook",
+  "displayName": "CoverHook",
+  "description": "Design click-worthy YouTube thumbnails and channel banners with CoverHook: plan, generate, score and revise from inside Claude. Includes a free thumbnail review that needs no account.",
+  "version": "0.1.1",
+  "author": {
+    "name": "CoverHook",
+    "email": "support@coverhook.com",
+    "url": "https://coverhook.com"
+  },
+  "homepage": "https://coverhook.com",
+  "repository": "https://github.com/coverhook-ai/youtube-thumbnail-skill",
+  "license": "MIT",
+  "icon": "./logo.png",
+  "supportUrl": "https://github.com/coverhook-ai/youtube-thumbnail-skill/issues",
+  "privacyPolicyUrl": "https://coverhook.com/privacy",
+  "termsOfServiceUrl": "https://coverhook.com/terms",
+  "keywords": [
+    "youtube",
+    "thumbnail",
+    "youtube-thumbnail",
+    "channel-banner",
+    "book-cover",
+    "design",
+    "image-generation"
+  ],
+  "documentationUrl": "https://github.com/coverhook-ai/youtube-thumbnail-skill#readme",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "CoverHook API key",
+      "description": "Create one at https://coverhook.com/account (API keys). Needed to generate designs; leave it empty to use only the free thumbnail review.",
+      "sensitive": true
+    }
+  }
+}

@@ -1,0 +1,2054 @@
+{
+ "generated": "2026-11-09",
+ "source": "https://agentskillshub.top/best/ai-design/",
+ "kinds": [
+  {
+   "id": "ui",
+   "icon": "🎨",
+   "en": "Frontend design",
+   "zh": "UI 与前端美化"
+  },
+  {
+   "id": "system",
+   "icon": "📐",
+   "en": "Design systems",
+   "zh": "设计系统"
+  },
+  {
+   "id": "tool_mcp",
+   "icon": "🔌",
+   "en": "Figma & design tools",
+   "zh": "Figma 与设计工具"
+  },
+  {
+   "id": "to_code",
+   "icon": "🧱",
+   "en": "Design to code",
+   "zh": "设计稿转代码"
+  },
+  {
+   "id": "graphics",
+   "icon": "🖼",
+   "en": "Graphics & brand",
+   "zh": "海报与品牌"
+  },
+  {
+   "id": "review",
+   "icon": "🔍",
+   "en": "Design review",
+   "zh": "设计审查"
+  }
+ ],
+ "skills": [
+  {
+   "repo_full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "path": null,
+   "stars": 147259,
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Leonxlnx/taste-skill",
+   "path": null,
+   "stars": 112394,
+   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "emilkowalski/skills",
+   "path": null,
+   "stars": 55290,
+   "description": "Skills for Designers and Engineers.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Markdown",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Nutlope/hallmark",
+   "path": null,
+   "stars": 51569,
+   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "CSS",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "alchaincyf/huashu-design",
+   "path": null,
+   "stars": 29041,
+   "description": "Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "MengTo/Skills",
+   "path": null,
+   "stars": 7334,
+   "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "JimLiu/baoyu-design",
+   "path": null,
+   "stars": 6263,
+   "description": "Run Claude Design locally as an Agent Skill — Cursor, Codex, DeepSeek Harness & more. Produce polished UI mockups, prototypes, decks & wireframes as self-contained HTML, without claude.ai/design. Best with Opus or Claude.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "Appllama/appllama-skills",
+   "path": null,
+   "stars": 4983,
+   "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "nateherkai/scroll-craft",
+   "path": null,
+   "stars": 4795,
+   "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "dickwu/apple-design-skill",
+   "path": null,
+   "stars": 3033,
+   "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": null
+  },
+  {
+   "repo_full_name": "oil-oil/oil-ui",
+   "path": null,
+   "stars": 3004,
+   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "dominikmartn/nothing-design-skill",
+   "path": null,
+   "stars": 2855,
+   "description": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "bergside/typeui",
+   "path": null,
+   "stars": 2225,
+   "description": "Build better UI with AI",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "zanwei/design-dna",
+   "path": null,
+   "stars": 2102,
+   "description": "Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate matching UI from your content.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Trystan-SA/claude-design-system-prompt",
+   "path": null,
+   "stars": 2053,
+   "description": "Reverse-engineered system prompt and skill library that turns an LLM into an opinionated, accessibility-aware, AI-slop-resistant design collaborator.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "agiwhitelist/auteur",
+   "path": null,
+   "stars": 1041,
+   "description": "The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an executable anti-slop linter that gates every ship.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "bitjaru/styleseed",
+   "path": null,
+   "stars": 1003,
+   "description": "Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, multiple grammars, semantic palettes, reference compilation, and evidence-verified UI. MIT.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "superdesigndev/superdesign-skill",
+   "path": null,
+   "stars": 968,
+   "description": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "carmahhawwari/ui-design-brain",
+   "path": null,
+   "stars": 908,
+   "description": "A Cursor skill that gives AI agents real UI component knowledge — best practices, layout patterns, and design-system conventions for 60+ interface components — so it generates production-grade UI instead of generic output.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "xiaopu-ai/web-design",
+   "path": null,
+   "stars": 812,
+   "description": "A Claude Code SKILL for designing beautiful, consistent web pages — spec first, code second. ",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "AThevon/genjutsu",
+   "path": null,
+   "stars": 768,
+   "description": "Creative coding skills for Claude Code, claude.ai and Cowork. Motion, micro-interactions and design systems across Web (GSAP, Motion, Three.js, CSS), Android (Jetpack Compose) and Apple (SwiftUI). Proposes an interaction thesis you approve before it writes any code. Anti-AI-slop.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "ItsssssJack/power-design",
+   "path": null,
+   "stars": 768,
+   "description": "A Claude skill for slides that don't look like AI made them. Brand DNA × 20 codified design principles.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "joeseesun/qiaomu-design",
+   "path": null,
+   "stars": 680,
+   "description": "偏执型设计顾问：反 AI 味设计 + 风格试衣间 + 58 站设计系统库的 Claude Code Skill | Opinionated design advisor for Claude Code: anti-generic UI, style fitting room, 58 real-site design systems.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "pulkitxm/claude-directory",
+   "path": null,
+   "stars": 625,
+   "description": "Open-source AI interfaces built with Claude (Fable 5) including hero sections, GLSL shaders, design systems, animations, 3D components  and and landing pages,  in React, Tailwind, and Three.js. Plug them into your AI agent and ship faster.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "julianoczkowski/designer-skills",
+   "path": null,
+   "stars": 601,
+   "description": "A collection of agent skills for designers who prototype and build with AI coding tools. These skills encode design process so AI follows a structured path instead of producing random output.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "codeswithroh/tastemaker",
+   "path": null,
+   "stars": 535,
+   "description": "A Claude Code skill that grounds AI-generated UI in real reference images and a persistent per-developer taste profile, instead of generic AI-slop defaults.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "INSANE0777/Awwwards-mcp",
+   "path": null,
+   "stars": 529,
+   "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "ceorkm/mobile-app-ui-design",
+   "path": null,
+   "stars": 524,
+   "description": "Professional mobile app UI/UX design skill for Claude Code",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
+   "repo_full_name": "geekjourneyx/claude-design-card",
+   "path": null,
+   "stars": 474,
+   "description": "Claude Code skill for generating design cards in 14 formats — platform   covers, social sharing cards, and editorial layouts following Anthropic",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": null
+  },
+  {
+   "repo_full_name": "senlindesign/taste-skill",
+   "path": null,
+   "stars": 454,
+   "description": "Claude Code skill — reverse-engineer any website's design taste: concrete tokens + opinionated trade-offs (WHY, not just WHAT)",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": null
+  },
+  {
+   "repo_full_name": "educlopez/ui-craft",
+   "path": null,
+   "stars": 442,
+   "description": "Design engineering system for AI coding agents — ship UI with craft-level quality. Install as an agent skill.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Go",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "vmc-inner-circle/k-style-ui-ux",
+   "path": null,
+   "stars": 394,
+   "description": "PRD 한 장으로 한국 앱 스타일 모바일 화면 초안을 15분 안팎에 만드는 Claude Code·Codex 플러그인",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "tenfoldmarc/website-builder-setup",
+   "path": null,
+   "stars": 380,
+   "description": "Build professional animated websites with Claude Code — no coding needed. One install, three tools: UI/UX Pro Max + Framer Motion + 21st.dev. By @tenfoldmarc",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
+   "repo_full_name": "Adityaraj0421/naksha-studio",
+   "path": null,
+   "stars": 353,
+   "description": "A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,000+ lines of expert design knowledge. Your agency's design brain, inside your terminal.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "referodesign/refero_skill",
+   "path": null,
+   "stars": 343,
+   "description": "Research-first design skill for AI agents. 150K+ real app screens and flows via Refero MCP.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "hylarucoder/benchmark-skill-ui-ux-pro-max",
+   "path": null,
+   "stars": 322,
+   "description": null,
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": null
+  },
+  {
+   "repo_full_name": "enmerasoftware/ai-design-check",
+   "path": null,
+   "stars": 242,
+   "description": "Design rules and a zero-dependency checker for interfaces built with AI coding agents, on the web and in SwiftUI and Jetpack Compose apps. English and Turkish.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "originaleric/dig-ui-skill",
+   "path": null,
+   "stars": 230,
+   "description": "Built by Dig:An agent-readable, prompt-as-code design system for Codex, Cursor, and Claude Code: catalogs, layouts, blocks, workflows, and personal UI customization.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "axiaoge2/Apple-Hig-Designer",
+   "path": null,
+   "stars": 225,
+   "description": "A Agent Skill for designing professional interfaces following Apple Human Interface Guidelines 一项用于设计苹果前端交互界面的代理技能",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Nutlope/variate",
+   "path": null,
+   "stars": 222,
+   "description": "A compact design skill that generates four design variations of a component to iterate better on your UIs. A skill for Claude Code, Codex CLI, and opencode.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "jiji262/claude-design-skill",
+   "path": null,
+   "stars": 217,
+   "description": "A portable Claude Skill that turns Claude into an expert designer for HTML artifacts — decks, landing pages, prototypes, animations, posters. Adapted from Claude.ai's internal Design system prompt.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "3x-haust/oh-my-design",
+   "path": null,
+   "stars": 211,
+   "description": "Design cognition loop for Codex, Claude Code, and Pi-compatible agents — frame, diverge, see, reframe",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Wholiver/swiftui-design-skill",
+   "path": null,
+   "stars": 209,
+   "description": "SwiftUI Front-End Design Skills — Six Ironclad Rules Against AI Sloppiness, Design Direction Consulting, Brand Asset Guidelines, and Five-Dimensional Review. Supports all AI agent platforms, including Claude Code, Cursor, Codex, and OpenCode.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "dembrandt/dembrandt-skills",
+   "path": null,
+   "stars": 188,
+   "description": "Senior-level UX and design-system knowledge, packaged so your AI agent applies it automatically.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public",
+   "path": null,
+   "stars": 188,
+   "description": "An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "yzfly/awesome-design-html",
+   "path": null,
+   "stars": 184,
+   "description": "115 brand-themed HTML designs as a Claude Code skill (93 web + 22 iOS, incl. 20 China showcase). Install in one line, then talk: 'do a Linear-style page', '飞书风的页面', 'Spotify Now Playing iPhone mockup'.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "touchine-ojo/OJO-Design-Skills",
+   "path": null,
+   "stars": 175,
+   "description": "Reusable UI/UX design skills for AI coding agents — Codex, Claude Code, ZCode, and more.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Ilm-Alan/frontend-design",
+   "path": null,
+   "stars": 163,
+   "description": "Frontend design skill for Claude Code, Codex, and Gemini CLI. Eight aesthetic anchors, each locking palette, typography, and texture to specific CSS tokens. Pick one per brief.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "zeke/swiss-design-skill",
+   "path": null,
+   "stars": 163,
+   "description": "A Swiss International Style design system skill for AI agents",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "robonuggets/design-system",
+   "path": null,
+   "stars": 152,
+   "description": "Give Claude a brand reference, get a full design system page + 1-page A4 brand book PDF.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "TheGoat395/Codex-Skills",
+   "path": null,
+   "stars": 137,
+   "description": "Codex-first Agent Skills library for premium frontend, website, motion, accessibility, QA, and handoff workflows.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "HermeticOrmus/LibreUIUX-Claude-Code",
+   "path": null,
+   "stars": 124,
+   "description": "UI/UX system for Claude Code: 71 plugins, 93 agents, 74 skills. Design mastery, archetypal design, accessibility, and frontend workflows in one validated plugin marketplace.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "TidyFactor/Styler",
+   "path": null,
+   "stars": 121,
+   "description": "Production-Stage Visual Design & In-Codebase UI Engineering Suite",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "ohmiler/gridgeist",
+   "path": null,
+   "stars": 119,
+   "description": "Gridgeist turns product intent into a rigorous visual system—without the generic AI SaaS aftertaste.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "SpaceZephyr/brand-design-md",
+   "path": null,
+   "stars": 116,
+   "description": "A Claude Code Skill that gives your AI agent the design language of 62 world-class brands — on demand.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
+   "repo_full_name": "cth9191/taste-vault",
+   "path": null,
+   "stars": 116,
+   "description": "Local design-taste gallery: screenshots in, design vocabulary + paste-ready Claude Code briefs out. Step 1 of the 3-step web design process.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "MickeyAlton33/web-designer-plugin",
+   "path": null,
+   "stars": 114,
+   "description": "Award-winning web design skill for Claude Code. 48 patterns from 38 top websites. Stop generating generic AI frontends.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "MaxHan7/frontend-ui-standards-skill",
+   "path": null,
+   "stars": 106,
+   "description": "Codex skill for design-system-first frontend UI implementation",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "yizhiyanhua-ai/fireworks-design",
+   "path": null,
+   "stars": 106,
+   "description": "🎆 A Claude Code workflow that replicates ClaudeDesign — parallel design exploration, panel judging, synthesis, and adversarial refinement to a single world-class frontend page. 双语 README。",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "ihlamury/design-skills",
+   "path": null,
+   "stars": 105,
+   "description": "Opinionated UI constraints extracted from the best design systems. Use with AI agents to build pixel-accurate interfaces.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
+   "repo_full_name": "saifyxpro/ui-ux-design-pro-skill",
+   "path": null,
+   "stars": 98,
+   "description": "AI spairings, 150+ reasoning rules, CLI, and 18 platform templates. Works with Claude, Cursor, Windsurf, Copilot, Antigravity, Cline & more.kill for premium UI/UX design — 107 styles, 127 palettes, 107 font ",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "szilu/ux-designer-skill",
+   "path": null,
+   "stars": 97,
+   "description": "A Claude Code skill that provides comprehensive UX/UI design guidance based on modern best practices (2026).",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Laith0003/ux-skill",
+   "path": null,
+   "stars": 96,
+   "description": "Design intelligence engine for AI coding tools (Claude Code, Cursor, Windsurf). Deterministic anti-AI-slop linter with 152 rules, 160 brand specs, a 7-axis synthesizer, an MCP server (18 tools), 25 commands, 17 IDEs. Offline, never calls an LLM. MIT.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "albertirgi/replica",
+   "path": null,
+   "stars": 96,
+   "description": "Rebuild any UI from a reference and prove it with a score. An Agent Skill for Claude Code and other coding agents: captures a site, screenshot or screen recording, then scores the clone on layout, style, pixels and motion until it passes.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "h3nryprod01/design-taste",
+   "path": null,
+   "stars": 93,
+   "description": "Elite frontend design taste for Claude Code / Cowork — a merged synthesis of emilkowalski/skill, pbakaus/impeccable, and leonxlnx/taste-skill. Typography, color, motion, components, anti-slop.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "awesome-skills/mobile-app-design",
+   "path": null,
+   "stars": 85,
+   "description": "Comprehensive mobile app UI/UX design skill for Claude Code - iOS, Android, accessibility, React Native best practices",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": null
+  },
+  {
+   "repo_full_name": "Songzhi-lab/chinese-font-selector",
+   "path": null,
+   "stars": 83,
+   "description": "全网首个中文字体专业知识包：可商用中文字体库（授权三级分类）、场景×气质选字矩阵、中英混排与排版规则。让 AI 选中文设计字体不再甩给你一堆 Inter / Chinese font selection agent skill: license-safe free commercial CJK fonts, scene-based selection matrix, CJK-Latin pairing rules. Works with Claude Code / Cursor / Kimi / Codex.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "pedrojaques99/visant-skills-public",
+   "path": null,
+   "stars": 83,
+   "description": "Skills de Claude Code da Visant: auditoria de UI anti-slop, motion, frontend, copy. Com detectores executáveis.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "kimsh-1/deck-factory",
+   "path": null,
+   "stars": 80,
+   "description": "One line of intent → a presentation-grade, dark-editorial HTML deck. A Claude Code skill.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "CSS",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "haider-nawaz/liquid-glass-skill",
+   "path": null,
+   "stars": 78,
+   "description": "Claude Code skill for building and migrating Apple platform apps with SwiftUI Liquid Glass design system (iOS 26+, macOS 26+)",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
+   "repo_full_name": "PyModel/niblet-skill-mcp",
+   "path": null,
+   "stars": 77,
+   "description": "MCP server and design skill that grounds coding-agent UI work in real product screens. Two tools, npx-installable.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "CaesiumY/ko-design-md",
+   "path": null,
+   "stars": 75,
+   "description": "한국 브랜드의 디자인 언어를 출처가 달린 DESIGN.md 한 장으로 정리한 오픈 카탈로그 — Open catalog of Korean brands' design languages, one cited DESIGN.md per brand.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "AgriciDaniel/gogh",
+   "path": null,
+   "stars": 69,
+   "description": "Gogh is a source-cited Obsidian operating brain that turns six frontend design skills into one advisable stack for AI coding agents.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "QingYunA/agent-html",
+   "path": null,
+   "stars": 65,
+   "description": "Zero-dependency, single-file HTML design system & agent skill inspired by shadcn/ui. 100% offline, zero npm, 6 layout archetypes & atomic arsenal for LLMs.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": null
+  },
+  {
+   "repo_full_name": "phazurlabs/sumi",
+   "path": null,
+   "stars": 59,
+   "description": "Sumi — UX/UI design intelligence for Claude Code: 43 skills, 168 references, 37 commands, an anti-slop engine, and an auditable citation trail. Start with /sumi:start.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "Ilbie/Toss-Design-Skill",
+   "path": null,
+   "stars": 58,
+   "description": "Toss Tech Design 아티클을 참고해 만든 비공식 스킬 입니다.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "frhscopex/design-skill-os",
+   "path": null,
+   "stars": 57,
+   "description": "The elite design intelligence layer for AI agents, synthesized from 10+ legendary design books. It primes your AI with the collective strategic wisdom of master designers to generate high-intent UI/UX with zero \"schtick.\"",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "stevembarclay/pencilplaybook",
+   "path": null,
+   "stars": 57,
+   "description": "PencilPlaybook is the UI Skills / Taste-Skill for Pencil.dev + Claude Code — a design playbook that gives Claude real perceptual psychology and senior-level guardrails so it stops producing averaged-out AI slop.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "iamzifei/james-design",
+   "path": null,
+   "stars": 39,
+   "description": "Expert UI design skill for Claude Code — create hi-fi HTML designs, prototypes, slide decks, and animations",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "nghiahsgs/skills-slides",
+   "path": null,
+   "stars": 35,
+   "description": "50,000+ unique HTML presentation designs. Zero dependencies. Anti-AI-slop. A Claude Code skill.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": null
+  },
+  {
+   "repo_full_name": "regutierrez/ui-ux-skill",
+   "path": null,
+   "stars": 31,
+   "description": "UI-UX skill that is a fork of https://github.com/nextlevelbuilder/ui-ux-pro-max-skill, rewritten in Python",
+   "kind": "ui",
+   "security_grade": "caution",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "sva-admin/sv-academy-prom-design",
+   "path": null,
+   "stars": 30,
+   "description": "Ready-to-use design taste for Claude Code, Cowork, and Cursor. Prom = Thai for ready. Learn free at loop.sv-academy.org",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "diegomarino/tui-design",
+   "path": null,
+   "stars": 26,
+   "description": "Agent skill for designing, mocking, building and auditing terminal UIs",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "jmlweb/storybook-vrhythm",
+   "path": null,
+   "stars": 22,
+   "description": "Baseline grid for Storybook that coding agents can run: a measured audit with exact pixel deltas, plus a visual overlay",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Nyx-abu/awwwards-ui-skill",
+   "path": null,
+   "stars": 21,
+   "description": "Skill that forces award-tier design quality on AI-generated UIs. Teaches Claude Code / Codex / Antigravity to build with real design intent — motion, typography, color, WCAG AA — instead of generic slop.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "senlindesign/proof",
+   "path": null,
+   "stars": 18,
+   "description": "Proof — a product design skill for Claude Code & Codex. Product pages that look shipped, not generated, learned from 400+ real product pages: 8 page types, 10 sections, and 4 visual styles (Minimal, Business, Colorful, Editorial) in light and dark.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Shawnchee/frontend-god-mode",
+   "path": null,
+   "stars": 16,
+   "description": "Every famous frontend design skill, in one skill",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "marcosnovo/unslop-design",
+   "path": null,
+   "stars": 15,
+   "description": "An agent skill (Claude Code, Codex, Cursor, Copilot, Gemini CLI...) that makes your app or site stop looking AI-generated: 64 numbered design fixes, scripts that score your UI from 0 to 100 (example: 26 → 100), and a before/after you approve.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "SandroHub013/awwwards-skill",
+   "path": null,
+   "stars": 14,
+   "description": "Awwwards is not a style, it's a scoring system. A Claude Code skill that encodes the Design 40 / Usability 30 / Creativity 20 / Content 10 rubric as an 8-phase build method, with 18 references, working templates and a runnable real-browser audit.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "narenkatakam/ux-audit",
+   "path": null,
+   "stars": 14,
+   "description": "Give your AI coding assistant a design eye. 12 principles, 13 reference docs, 7 component checklists. Works with Claude Code, Cursor, Codex, and Windsurf.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "justskill-ai/justskill-design",
+   "path": null,
+   "stars": 11,
+   "description": "Design with your coding agent — A skill, not a product: no MCP server, no app to install, no account, no build step, no npm install.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "LaoFeng-mouse/fantasy-mouse-ui",
+   "path": null,
+   "stars": 10,
+   "description": "Model-neutral Fantasy Mouse UI design plugin for Codex, Claude, Gemini, DeepSeek, and generic Agents",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "ajantoniou/fable-design-system",
+   "path": null,
+   "stars": 10,
+   "description": "Bring Fable-style design taste to any AI coding agent. Free MIT design system for Claude, Opus 4.8, Codex, Cursor, Gemini & Antigravity. By Dr. Antoniou, free from UploadCheck.",
+   "kind": "ui",
+   "security_grade": "caution",
+   "language": "HTML",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "linkonai2026-kr/design-on",
+   "path": null,
+   "stars": 10,
+   "description": "한 문장이면 완성된 웹페이지가 나오는 디자인 오케스트레이터. 제작 4트랙·검수 3트랙 병렬 실행 + 안티패턴 59종 기계 검사로 'AI 티'를 0건까지 잡는다. Impeccable·tasteskill·UI Skills·emil-skill 내장. Claude Code / Codex 지원.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "sshahzaiib/senior-designer-skill",
+   "path": null,
+   "stars": 10,
+   "description": "Evidence-based senior product designer skill for Claude Code — turns any UI/app build into research-driven, accessible, non-generic design. Sourced from 158 vetted publications (Apple HIG, WCAG, NN/g, Refactoring UI) with a scored quality checklist.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "alwkala/Cinematic-Landing-Kit",
+   "path": null,
+   "stars": 9,
+   "description": "Memory-driven design system for AI coding agents using context-and-memory package that instructs **any AI coding agent** to produce scroll-driven, cinematic product landing pages — the kind that feel like a luxury TV ad, not a website.  One HTML file, CDN libraries, zero build step.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "ABC-xiaoxuan/award-level-web-design",
+   "path": null,
+   "stars": 8,
+   "description": "Agent skill: design web pages to Awwwards/Webby/FWA standard with an 8-dimension screenshot self-review loop (Claude Code, Codex, Cursor...)",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "SuanFishXYY/suanfish-design-system",
+   "path": null,
+   "stars": 8,
+   "description": "🐟 Suanfish Design System — 33 specialized AI design agents across 7 tiers with REJECT mechanism. Multi-agent design language SKILL for Claude Code / Codex CLI / Copilot CLI. v2.5 adds AI-native Path G (streaming · tool-calls · reasoning · citations · artifacts).",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "yckonnnnn/zack-design-skills",
+   "path": null,
+   "stars": 8,
+   "description": "8 个设计技能 + 60 条可执行判断标准，专治网页「一眼就是 AI 做的」。装进 Claude Code / Cursor / Codex 即用。",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "joepUI/motion-ref-skill",
+   "path": null,
+   "stars": 7,
+   "description": "AI coding agent skill for UI motion design. 111 production-ready effects across 13 categories — describe your product scenario, get CSS/JS code you can ship. Works with Claude Code, Codex, OpenClaw, and any SKILL.md-compatible agent.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "nabinkhair42/structural-grid-skill",
+   "path": null,
+   "stars": 5,
+   "description": "Structural Grid (Exposed Grid / Rail Layout) design system skill for AI coding agents.",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "undsky/doudou-color-skill",
+   "path": null,
+   "stars": 5,
+   "description": "融合东方五行色彩哲学与现代色彩和弦理论，提供数字 UI/UX、品牌包装印刷与视觉海报的专业色彩方案",
+   "kind": "ui",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": null
+  },
+  {
+   "repo_full_name": "nexu-io/open-design",
+   "path": null,
+   "stars": 106782,
+   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "Manavarya09/design-extract",
+   "path": null,
+   "stars": 4976,
+   "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "bergside/design-md-chrome",
+   "path": null,
+   "stars": 3157,
+   "description": "Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on TypeUI",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "plugin87/ux-ui-agent-skills",
+   "path": null,
+   "stars": 3146,
+   "description": "Turn Claude into a senior design architect: DTCG tokens, 52 components, WCAG 2.2 AA-AAA, 138 design systems, any-framework code, and 50 objective gates that fail the build instead of faking success.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "feimacode/open-design-agent-kit",
+   "path": null,
+   "stars": 1075,
+   "description": "Make posters, social posts, slides and landing pages in the coding agent or chat you already use (Copilot, Claude, Codex, Cursor), with 198 design systems, checks and PDF/PNG/PowerPoint export.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "dominikmartn/hue",
+   "path": null,
+   "stars": 893,
+   "description": "open-source skill that learns any brand and turns it into a complete design system. works on claude code and codex. install once, every UI your assistant builds matches your brand.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "AnxForever/stylekit",
+   "path": null,
+   "stars": 788,
+   "description": "StyleKit（stylekit.top）— 149 curated web & UI design styles with copy-ready AI prompts, design tokens and component recipes. Open-source, by AnxForever.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "op7418/dsh-guizang-design",
+   "path": null,
+   "stars": 702,
+   "description": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "AGPL-3.0"
+  },
+  {
+   "repo_full_name": "Railly/tinte",
+   "path": null,
+   "stars": 629,
+   "description": "Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + tokens.css, lint what bypasses your tokens.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "kwakseongjae/oh-my-design",
+   "path": null,
+   "stars": 578,
+   "description": "Give your AI coding agent a design system. One command installs 500+ quality-graded company DESIGN.md references + skills into Claude Code, Codex, Cursor, and OpenCode. Free, MIT, zero AI calls.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "marvkr/better-design",
+   "path": null,
+   "stars": 562,
+   "description": "🎨 Open-source design MCP server + shadcn/ui registry — AI design systems for Claude Code, Cursor, Codex, GitHub Copilot & any MCP client. 31 brand-grade themes (Linear, Stripe, Vercel, Notion, Apple, Supabase, Figma…) + design tokens, UI principles & WCAG rules. Install any component with one command.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "guiguiyan930-source/game-ui-design-workflow",
+   "path": null,
+   "stars": 415,
+   "description": "一套面向游戏 UI 设计的 Cursor Agent Skills 工作流，覆盖原型视觉生成、风格切换、页面延展与组件拆解，并通过 Spec-Kit 文档、视觉契约和资源清单保证多页面一致性与可交付性。",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "arla6ka/design.how",
+   "path": null,
+   "stars": 287,
+   "description": "Design systems, skills and visuals for coding agents",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "oalanicolas/claude-design-premium",
+   "path": null,
+   "stars": 281,
+   "description": "Claude Design starter kit for premium design systems",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "arvindrk/extract-design-system",
+   "path": null,
+   "stars": 277,
+   "description": "Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "redongreen/uSpec",
+   "path": null,
+   "stars": 251,
+   "description": "Generate design system documentation for your UI components, directly from your AI agent. Renders into Figma or a portable .md file. Works with Cursor, Claude Code, and Codex.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "uxKero/anydesign",
+   "path": null,
+   "stars": 241,
+   "description": "Claude skill that analyzes images, websites, and Figma files and generates a structured design.md with token system, component inventory, and reconstruction notes.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "southleft/story-ui",
+   "path": null,
+   "stars": 239,
+   "description": "AI-powered Storybook story generator — works with any framework, any design system, any LLM provider",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "senlindesign/claude2figma",
+   "path": null,
+   "stars": 207,
+   "description": "An enforcement layer for Claude Code + Figma — 4 skills that keep AI on your Design System rails. Components stay linked, tokens stay bound, nothing goes off-spec.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "tsubotax/melta-ui",
+   "path": null,
+   "stars": 202,
+   "description": "人間にも、AIにも、読めるデザインシステム — AI-Ready Design System for Claude Code & Cursor",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "jamesrochabrun/Easel",
+   "path": null,
+   "stars": 169,
+   "description": "Easel is a Codex and Claude macOS workspace for AI-assisted product design and frontend iteration. It brings a local project library, design-system setup, Codex chat, a live web preview with a point-and-click inspector, and slide tooling together in one native SwiftUI app",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "Swift",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "skydashnet/material-design-3-ui-skill",
+   "path": null,
+   "stars": 164,
+   "description": "A reusable Agent Skill for designing, reviewing, and implementing UI/UX with Google Material Design 3, Material You, M3 Expressive, accessibility, adaptive layouts, and semantic design tokens.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "PowerShell",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "bergside/design-md-figma",
+   "path": null,
+   "stars": 156,
+   "description": "Figma plugin that extracts local style guidelines and generates DESIGN.md and SKILL.md files for AI tools such as Claude Code, Codex, Cursor, and other AI tools",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "luongnv89/sleek-ui",
+   "path": null,
+   "stars": 136,
+   "description": "The Unsplash of design systems for AI agents — re-skin your app with one URL",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "OpenLabs-so/oa-design",
+   "path": null,
+   "stars": 135,
+   "description": "The Open Analytics design language as an agent skill: component recipes with type-checked source, token CSS, and a CLI. Works with Claude Code, Cursor, or any agent.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "ckryptickunal/OpenDesigner",
+   "path": null,
+   "stars": 117,
+   "description": "A free, open-source add-on for Claude, ChatGPT, Codex and Cursor that turns a few plain answers into a design system, so everything you build looks like it belongs together.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "bluzir/claude-code-design",
+   "path": null,
+   "stars": 109,
+   "description": "Claude Design reproduced for Claude Code — HTML decks, prototypes, design systems, animated videos via skills + starters + Chrome DevTools MCP",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": null
+  },
+  {
+   "repo_full_name": "Devesh-Shirsath/spotkit",
+   "path": null,
+   "stars": 107,
+   "description": "Spotkit — a Claude Code skill that turns a feature description into minimal, abstract SVG product illustrations that all belong to one design system.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Bearisbug/Quilt",
+   "path": null,
+   "stars": 106,
+   "description": "AI-native infinite-canvas design tool: describe an app, get multi-screen HTML designs on an infinite canvas, click through them as a prototype, and let your local coding agent read and write the canvas over MCP.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "southleft/figma-console-mcp-skills",
+   "path": null,
+   "stars": 96,
+   "description": "The most powerful Figma Console MCP capabilities, repackaged as Markdown skills for the native Figma MCP server — design tokens, variables, component analysis, WCAG lint, a11y audits, version history, FigJam & Slides.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "educlopez/design-bites",
+   "path": null,
+   "stars": 92,
+   "description": "Curated DESIGN.md files for inspiring websites — design systems decoded for AI agents. By Sparkbites.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "jrpease/throughline",
+   "path": null,
+   "stars": 80,
+   "description": "Throughline — one unbroken line from design to code. A Claude Code plugin that guides you from a blank Figma file to a synced, story-tested component library.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "birdseyevue/daisyui-mcp",
+   "path": null,
+   "stars": 77,
+   "description": "🌼 A token-friendly local MCP server for DaisyUI component documentation using their public llms.txt.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "byadityaraj/designmd",
+   "path": null,
+   "stars": 75,
+   "description": "Production-grade design context for AI coding workflows. Extract a real design system from any URL — colors, typography, spacing, breakpoints — as a portable DESIGN.md.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "qiuyiwu1989-star/opendesign",
+   "path": null,
+   "stars": 74,
+   "description": "从真实网站提取设计系统，并通过 MCP 把设计规范交给 AI 编程 Agent。 | Extract design systems from real websites and give AI coding agents grounded specifications through MCP.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "yuvrajangadsingh/brandmd",
+   "path": null,
+   "stars": 72,
+   "description": "Stop Claude Code/Cursor from guessing UI. Extract any website's design system into a spec-valid DESIGN.md that passes the official @google/design.md linter.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "jiemianduan/poster-style-transfer",
+   "path": null,
+   "stars": 69,
+   "description": "An open Agent Skill for extracting poster design systems and transferring them to original poster concepts.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "gregkozakiewicz/roast-my-design-system",
+   "path": null,
+   "stars": 65,
+   "description": "AI design system scanner + mcp server. Scores repos 0-100, writes fix prompts. 30K+ npm downloads.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "hakilee/design-farmer",
+   "path": null,
+   "stars": 63,
+   "description": "Agent skill that turns design system quality from \"best effort\" into a repeatable engineering workflow.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": null
+  },
+  {
+   "repo_full_name": "MohtashamMurshid/getdesign",
+   "path": null,
+   "stars": 55,
+   "description": "On-demand design systems from any URL. Five surfaces, one agent: web, API, CLI, TypeScript SDK, and a portable agent skill that runs inside Claude Code, Codex, and Cursor.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "hasi98/designpull",
+   "path": null,
+   "stars": 55,
+   "description": "Generate Google Stitch compatible DESIGN.md files from any website using AI vision. Bring your own Gemini, OpenAI, Claude, or Ollama key. No backend, no cost.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "jubscodes/get-shit-pretty",
+   "path": null,
+   "stars": 55,
+   "description": "Design engineering for AI coding tools. Brand identity + design projects, from strategy to code.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "natdexterra/work-with-design-systems",
+   "path": null,
+   "stars": 53,
+   "description": "Inspect, build, or extend Figma design systems from Claude Code. Read-only audits with WCAG checks and component scoring, build mode with variable bindings and slots, optional Phase 6 sync to tokens.css + AI rules.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "lemonteaau/smartisan-ui-skill",
+   "path": null,
+   "stars": 36,
+   "description": "用于构建Smartisan OS风格UI的Agent Skill",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "Dart",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "seungdori/web-stylebook-mcp",
+   "path": null,
+   "stars": 29,
+   "description": "MCP server that gives AI coding agents scored design directions, UI-state plans, and WCAG-checked design tokens. Deterministic, offline, no API key.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "ake77-code/distill-design",
+   "path": null,
+   "stars": 27,
+   "description": "把任意网站蒸馏成一份 DESIGN.md —— AI 能直接读懂、用来生成符合品牌的界面的纯文本设计规范。Distill any website into a DESIGN.md — a plain-text design-system spec AI agents read to generate on-brand UI.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": null
+  },
+  {
+   "repo_full_name": "dgesteves/onsystem",
+   "path": null,
+   "stars": 19,
+   "description": "Keeps coding agents on your design system: catches palette colors, native elements and APIs your system lacks, at every edit and pull request, with the fix. Set it up once in your design-system package; every app in your monorepo gets it.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "mmohajer9/video-to-ui",
+   "path": null,
+   "stars": 15,
+   "description": "Turn a UI screen recording into design data, code edits, or a runnable React scaffold. A Claude Code skill.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Eronred/designspec",
+   "path": null,
+   "stars": 11,
+   "description": "Keep AI-written UI on your design system: a spec of your tokens and components that coding agents follow and CI enforces.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "imsaif/design-with-claude",
+   "path": null,
+   "stars": 11,
+   "description": "dwic is a product designer inside your terminal. Run npx dwic-audit to audit your design system for WCAG contrast failures, token drift, and structural gaps, then fix what it finds with 48 design specialists. Remembers your design decisions across sessions.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "kalilfagundes/design-system-extractor-skill",
+   "path": null,
+   "stars": 8,
+   "description": "A Claude/Antigravity/Opencode AI skill that reverse-engineers design systems from any website — extracting colors, typography, spacing, and components into interactive HTML documentation.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": null
+  },
+  {
+   "repo_full_name": "juanlara-aidev/macos-26-design",
+   "path": null,
+   "stars": 7,
+   "description": "macOS 26 (Liquid Glass) como skill drop-in para Claude Code, Cursor y Gemini CLI.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "kenneives/design-token-bridge-mcp",
+   "path": null,
+   "stars": 5,
+   "description": "MCP server that translates design tokens between platforms — Tailwind, Figma, CSS to Material 3, SwiftUI, and CSS Variables. Built for the v0 → Figma → Claude Code pipeline.",
+   "kind": "system",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "GLips/Figma-Context-MCP",
+   "path": null,
+   "stars": 16179,
+   "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "southleft/figma-console-mcp",
+   "path": null,
+   "stars": 3245,
+   "description": "Your design system as an API. Connect AI to Figma for extraction, creation, and debugging.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "arinspunk/claude-talk-to-figma-mcp",
+   "path": null,
+   "stars": 676,
+   "description": "A Model Context Protocol (MCP) that allows Claude Desktop and other AI tools (Claude Code, Cursor, Antigravity, etc.) to read, analyze, and modify Figma designs",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "penpot/penpot-mcp",
+   "path": null,
+   "stars": 535,
+   "description": "Penpot's official MCP Server",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MPL-2.0"
+  },
+  {
+   "repo_full_name": "moguzbulbul/blueprint-animation",
+   "path": null,
+   "stars": 432,
+   "description": "Claude Design skill: animated before → after UX redesign, explained step by step through a blueprint drawing. By @moguzbulbul.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "TranHoaiHung/figma-ui-mcp",
+   "path": null,
+   "stars": 266,
+   "description": "AI can draw UI directly on the Figma canvas via JavaScript, and read existing designs back as structured data. Works with Claude Code, Cursor, VS Code, and Windsurf. No API KEY required.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "noemuch/bridge",
+   "path": null,
+   "stars": 156,
+   "description": "Design in Figma with Claude Code. Bridge connects your terminal to the Figma Plugin API via WebSocket.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "alima-max/prototype-to-figma-skill",
+   "path": null,
+   "stars": 142,
+   "description": "Claude skill: Prototype → Figma. Analyzes a Claude Code prototype, maps components to your Figma design system via search + Code Connect, explodes each interaction flow into state-by-state frames, and annotates triggers, transitions, and edge cases, making prototypes reviewable by PMs, designers, and engineers without running code.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "hoangpm96/reqwise-figma-mcp",
+   "path": null,
+   "stars": 106,
+   "description": "An MCP server that lets AI agents read and draw on the Figma canvas — safely. Paired with a Figma plugin, it provides structured verification, safe-by-default drawing, and resilient multi-window support for Claude Code, Codex, Cursor, and other MCP clients.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "pmlaowangba-lab/laowangba-pmprototype-skill",
+   "path": null,
+   "stars": 105,
+   "description": "Codex skill for product prototype generation with IA, design gates, page UI YAML, and Figma workflow.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "youware-labs/figma-pilot",
+   "path": null,
+   "stars": 105,
+   "description": "MCP that let AI agents control Figma through code execution",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "HuolalaTech/huolala-figma-mcp",
+   "path": null,
+   "stars": 85,
+   "description": "Huolala's in-house MCP service that automatically converts Figma designs into high-fidelity UI code.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "alvinindra/figma-mcp-rust",
+   "path": null,
+   "stars": 78,
+   "description": "Figma MCP build with Rust, server with full read/write access via plugin (no REST API, no rate limits, 73 tools)",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "AsifKabirAntu/figsor",
+   "path": null,
+   "stars": 73,
+   "description": "Figsor is an MCP server that bridges Cursor to Figma, enabling chat-driven design creation and editing - directly on your Figma canvas.",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": null
+  },
+  {
+   "repo_full_name": "pro-vi/designer",
+   "path": null,
+   "stars": 61,
+   "description": "MCP / CLI for Claude Design",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "BIAsia/c2d2c",
+   "path": null,
+   "stars": 58,
+   "description": "Code-to-design-to-code: Claude Code skills closing the loop between Figma and a production codebase — d2c / c2d / ds-govern. Install: npx skills add BIAsia/c2d2c",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "runkids/figma-to-prompt",
+   "path": null,
+   "stars": 8,
+   "description": "🎨 Figma plugin — extract design frames into structured JSON & AI-ready prompts for code generation. Driving a coding agent? See figlens: github.com/runkids/figlens",
+   "kind": "tool_mcp",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "onlook-dev/onlook",
+   "path": null,
+   "stars": 27152,
+   "description": "The Developer Tool for Visual Engineers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "google-labs-code/stitch-skills",
+   "path": null,
+   "stars": 8710,
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "OpenCoworkAI/open-codesign",
+   "path": null,
+   "stars": 8183,
+   "description": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "ZSeven-W/openpencil",
+   "path": null,
+   "stars": 7169,
+   "description": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "Rust",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "nolangz/pixel2motion",
+   "path": null,
+   "stars": 2622,
+   "description": "AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "kgoedecke/doop",
+   "path": null,
+   "stars": 1909,
+   "description": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "AGPL-3.0"
+  },
+  {
+   "repo_full_name": "oil-oil/draw-ui",
+   "path": null,
+   "stars": 546,
+   "description": "UI design & mockup skill for Claude Code & Codex, from screenshot to code. 帮你出 UI 设计稿并还原成页面。",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": null
+  },
+  {
+   "repo_full_name": "lassejlv/loora",
+   "path": null,
+   "stars": 144,
+   "description": "A canvas design tool your agent can edit. Arrange structured UI nodes on the canvas; connect Claude, Codex, Cursor, or opencode over MCP",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "AGPL-3.0"
+  },
+  {
+   "repo_full_name": "ReScienceLab/super-prototyping",
+   "path": null,
+   "stars": 92,
+   "description": "A product-validation system for AI agents: idea → logo → product → brand → launch video in two hours. Desktop app + skills for Claude Code and Codex.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "sso-ss/vibe-ship-it",
+   "path": null,
+   "stars": 12,
+   "description": "AI skills and agents that help designers vibe-code their ideas to life. 14 skills, 4 agents, 3 platforms. Works with VS Code Copilot, Claude Code, and OpenAI Codex. Includes a DESIGN.md generator that extracts any website's design system.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "cychien/ezdesign",
+   "path": null,
+   "stars": 7,
+   "description": "The best way to design with AI agents.",
+   "kind": "to_code",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "nexu-io/html-anything",
+   "path": null,
+   "stars": 9480,
+   "description": "✨ The agentic HTML editor — your local AI agent writes the HTML, you ship it. 🚀 75 Skills × 9 Surfaces (magazine · deck · poster · XHS / tweet · prototype · data report · Hyperframes) 🛡️ Sandboxed preview · 📤 1-click to WeChat / X / Zhihu / HTML / PNG 🔑 Zero API key — Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider.",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "kaankiziltug/logo-design-skill",
+   "path": null,
+   "stars": 6404,
+   "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "yanliudesign/mono-color-skill",
+   "path": null,
+   "stars": 3625,
+   "description": "One-ink editorial print image skill — warm paper, halftone photography, active negative space, and restrained typography.",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "op7418/logo-generator-skill",
+   "path": null,
+   "stars": 2358,
+   "description": "logo-generator-skill",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": null
+  },
+  {
+   "repo_full_name": "joeseesun/qiaomu-mondo-poster-design",
+   "path": null,
+   "stars": 1364,
+   "description": "一句话生成大师级海报、书籍封面、专辑封面和各类设计作品。无需懂PS、配色或艺术史，AI自动选择最佳风格（基于20位传奇海报设计师）。支持电影海报、读书笔记、公众号封面、小红书配图等。默认9:16竖版，完美适配社交媒体。包含AI提示词优化、风格对比、图生图转换功能。触发词：\"Mondo风格\"、\"书籍封",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "kubai087/kubai-icons",
+   "path": null,
+   "stars": 528,
+   "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "neonwatty/logo-designer-skill",
+   "path": null,
+   "stars": 196,
+   "description": "An agent skill for creating and refining SVG logos through guided exploration and iteration.",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "SpaceZephyr/design-buddy",
+   "path": null,
+   "stars": 188,
+   "description": "Design Buddy: visual production Agent Skills for brand design systems, GPT-image-2 images, diagrams, infographics, logos, slide decks, WeChat layouts and social images",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": null
+  },
+  {
+   "repo_full_name": "dososo/blcaptain-style-skill",
+   "path": null,
+   "stars": 187,
+   "description": "中文图文卡片生成 Skill：一段内容 → 海报级图文组图（小红书 3:4 / 公众号封面）。1 引擎 + 3 视觉语言（静纸 Still Paper / 实证 Signal Proof / 图桥 Bridge Canvas），智能驱动 + 独家影像配方。",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "dacnay816y62-hub/fantasy-dongfang-jianyuehaibao",
+   "path": null,
+   "stars": 126,
+   "description": "东方文化编辑海报 v2 Codex skill：Image 2 出图、中文标题精炼、真实文化物证、A/B/C 三联测试",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
+   "repo_full_name": "luji12/daily-photo-playground",
+   "path": null,
+   "stars": 83,
+   "description": "Codex skill for reconstructing everyday photos into 3:4 high-saturation emotional editorial posters",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
+   "repo_full_name": "dacnay816y62-hub/regional-culture-poster",
+   "path": null,
+   "stars": 69,
+   "description": "把中国地域文化转译成克制当代的大字海报与编辑海报（非旅游宣传）",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "beyondtahir/beyondartist",
+   "path": null,
+   "stars": 67,
+   "description": "AI design skill for freelancers, content creators and digital marketers. Think like a designer. Execute like an artist.",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "dabodamjan/poster-maker",
+   "path": null,
+   "stars": 13,
+   "description": "AI flyer and poster generator for Claude Code. Describe a design, get editable HTML/CSS, export to high-res PNG or PDF.",
+   "kind": "graphics",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Owl-Listener/designer-skills",
+   "path": null,
+   "stars": 3303,
+   "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.",
+   "kind": "review",
+   "security_grade": "safe",
+   "language": "Markdown",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "kylezantos/design-motion-principles",
+   "path": null,
+   "stars": 1532,
+   "description": "A motion design skill with two modes — build interactive components with purposeful motion, or audit existing animations. Context-aware, per-designer guidance distilled from the published work of Emil Kowalski, Jakub Krehel, and Jhey Tompkins.",
+   "kind": "review",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "funboy322/avoid-ai-design",
+   "path": null,
+   "stars": 150,
+   "description": "Audits AI-generated frontend and rewrites it so it stops looking AI-made: purple-gradient slop and the \"tasteful\" defaults (cream + terracotta, mono chrome). Zero-dependency scanner included. The design counterpart to avoid-ai-writing.",
+   "kind": "review",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "evidence-codes/loom",
+   "path": null,
+   "stars": 8,
+   "description": "A design workflow for sites built with AI: honest screenshots, design adoption, learned house rules, safe previews. Layers on impeccable for Claude Code.",
+   "kind": "review",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  }
+ ]
+}
