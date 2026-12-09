@@ -1,10 +1,1338 @@
 {
   "skills": {
+    "ai-director": {
+      "commit": "68c4790c35f9e7a7fc0ca17079d5fd218e577ff9",
+      "computedHash": "3a6d37525ac1b0183615eb7d5ef1a3d6a7a0fd21faf9d781d9634c2141e6bc1c",
+      "skillPath": "plugins/content-team/skills/ai-director/SKILL.md",
+      "source": "cth9191/content-team",
+      "sourceType": "github",
+      "via": "."
+    },
+    "awwwards": {
+      "commit": "9532295aa6e02a84225c5f41dcbe81386e8e1ca6",
+      "computedHash": "9ca61df22f9961f50abd7e8b149aa169524304cfbfaa99a0779d440a871e12e5",
+      "skillPath": "awwwards/SKILL.md",
+      "source": "juliobsz/skills",
+      "sourceType": "github",
+      "via": "."
+    },
+    "claudex-loop": {
+      "commit": "53cddc42e39346fb8c6d5d612281a3b1add14e66",
+      "computedHash": "3de38bea588d2ba65729b9622f5e5432aee9b98048cbadfdcd72d58052466ea5",
+      "skillPath": "skills/claudex-loop/SKILL.md",
+      "source": "chaseai-yt/claudex-loop",
+      "sourceType": "github",
+      "via": "."
+    },
+    "claudex-route": {
+      "commit": "53cddc42e39346fb8c6d5d612281a3b1add14e66",
+      "computedHash": "77c4ad2c750f2ddce956919175c96ff9b96b3b9e65651e930d1cdf6c7e058b82",
+      "skillPath": "skills/claudex-route/SKILL.md",
+      "source": "chaseai-yt/claudex-loop",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "1d97f589137cc6f8247451f13415fe84a10f94b1756f14871e4268c33cbd7abe",
+      "skillPath": "codex-skill/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-adguardhome": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "d22caf6508e24155fb7ce1714f731d38a91dcb0d4fe7db2280a575a10861580d",
+      "skillPath": "skills/cli-anything-adguardhome/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-anygen": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "dfe86f81e2ce404a7a7ff656fbeb0801c55b2aa4ef40960e7fba8c1963ed2366",
+      "skillPath": "skills/cli-anything-anygen/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-audacity": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "9598079f72a9fb0330152e79f1d6534c0f060f8d0395c3f2356b3311af984a04",
+      "skillPath": "skills/cli-anything-audacity/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-blender": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "526dec1e61da472da08259e74be0d4387d679ce43dcd8a19560c091075e6545c",
+      "skillPath": "skills/cli-anything-blender/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-browser": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "9778b64cdc1619fddb4eda01015153c332ae982dbd1a8e574617095748af6e06",
+      "skillPath": "skills/cli-anything-browser/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-calibre": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "f4f15e46bd17b2bc6be3c8f9f9b2556acd121193dc31d15681691614eb29e38a",
+      "skillPath": "skills/cli-anything-calibre/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-ccswitch": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "04150af06b605a04a69874ed8d3a723efac19f46db1226ff4058964088e063e6",
+      "skillPath": "skills/cli-anything-ccswitch/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-chromadb": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "53437566b0551e4aaef02299e04354b398def9a38e070b08740a74b9a66b46ea",
+      "skillPath": "skills/cli-anything-chromadb/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-cloudanalyzer": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "1b47d082884c64c9eafed0360df51b4e86fcffd3362842adf97f4a073ee38470",
+      "skillPath": "skills/cli-anything-cloudanalyzer/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-cloudcompare": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "1c53fbecb8e2075340a1f033de3e4b574bf1d422235afbea01868f745b1a9309",
+      "skillPath": "skills/cli-anything-cloudcompare/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-comfyui": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "a13047d9e2a28336dd6c9bba38a66d227d80ef8ee09bd7cd23fa205ce72bb5b3",
+      "skillPath": "skills/cli-anything-comfyui/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-dify-workflow": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "4f6e36c279bb105700378c620b033b8c46c4734d8d2fabf077fa8443db47397f",
+      "skillPath": "skills/cli-anything-dify-workflow/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-drawio": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "c2f7e41cddc4dec46e543033a56cbbaa8ab24969002d9b4d014e821cb2058c11",
+      "skillPath": "skills/cli-anything-drawio/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-eez-studio": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "3af67931279fc5eee76b39d924862f82d068fac2bc92ab59c31ee2a8dca111b6",
+      "skillPath": "skills/cli-anything-eez-studio/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-eth2-quickstart": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "88661e8faa8e0cf06f57894412da72419c559e02f466d512edb3f43de9f7e6f2",
+      "skillPath": "skills/cli-anything-eth2-quickstart/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-exa": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "5431efc2ab5db8f848141d7c5ac0790890f40f1693d8fa0765f54f4c41f87fa8",
+      "skillPath": "skills/cli-anything-exa/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-firefly-iii": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "12fb3fdd72657b6ab74c236948c48d1a73499b3cf83f448f60e0dad11e6321f8",
+      "skillPath": "skills/cli-anything-firefly-iii/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-freecad": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "a6965a80679e56a74626deb6b5da916b28d9a7f822c4ecaaf2c08cf2ed5356f3",
+      "skillPath": "skills/cli-anything-freecad/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-gimp": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "f4d3dbd40f02b84da943c51a1118820a676ee78a52e0291bc9e6e2c9581458b8",
+      "skillPath": "skills/cli-anything-gimp/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-godot": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "7cf32fb16d8e783f7b3475bfa42345cede57bac150d6311e437866abd1ee1800",
+      "skillPath": "skills/cli-anything-godot/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-hermes": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "7aaf490fb51afa096a342c17f12faebf5e7b1133a5c4e2f3acc7158b3019de25",
+      "skillPath": "hermes-skill/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-inkscape": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "0ed2596fc7178ba826d9f15b57f9ced1ff342a818f0299bbf42aa6c89d6c9ba1",
+      "skillPath": "skills/cli-anything-inkscape/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-intelwatch": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "a72dc6fa80102285a2a3b332f782bbd03fe4d187ae71aff14258993ded71325c",
+      "skillPath": "skills/cli-anything-intelwatch/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-iterm2": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "950435f5292984cc761a2364bc23f2e2c0aa355a419e4c55cc342d1bc826f959",
+      "skillPath": "skills/cli-anything-iterm2/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-iterm2-ctl": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "ddaab24a5af6e80dec74916d0a2f5e4b1f73fb7185d9ddb72d90e509a04b2cde",
+      "skillPath": "skills/cli-anything-iterm2-ctl/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-joplin": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "e16004a01f89d8da20704edebff28cb4d1aac9f4c32aad595f518a9e60d4169a",
+      "skillPath": "skills/cli-anything-joplin/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-jumpserver": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "700517bebda14a3f1de684984b946e961f9d41be0e8c268277c7afa33e94581f",
+      "skillPath": "skills/cli-anything-jumpserver/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-kdenlive": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "4a565c5b8ee9144f83de23e516a4937ed3d23a79c6e865be982c1b44b36c21e2",
+      "skillPath": "skills/cli-anything-kdenlive/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-krita": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "6861c82a1ccb15bc29ccd6b7f255ea9ab1286a05a3bf70e20408949001b87d01",
+      "skillPath": "skills/cli-anything-krita/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-libreoffice": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "94fbdab1cf82eaaaa4a748bdf98c727739c0f99bb1df28ad10499893caef7312",
+      "skillPath": "skills/cli-anything-libreoffice/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-live2d": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "72472e1fd2525aa900f040888ed93a23c3e3aaf9e1ac97a255a342dd48b2f405",
+      "skillPath": "skills/cli-anything-live2d/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-lldb": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "3104a793add758ce763093148193db72ee36323ddce3828dfa61db581369ded4",
+      "skillPath": "skills/cli-anything-lldb/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-macrocli": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "3c8e6e3d5b77d1ff4279232893c8af69138fb2eefe5ba25d06b4dc431cdfb339",
+      "skillPath": "skills/cli-anything-macrocli/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-mailchimp": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "999322e1808aceb991a5112113d92f8cc71b859a88a41284909db413c02fe39f",
+      "skillPath": "skills/cli-anything-mailchimp/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-mermaid": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "74808c2088858b38707591ea81a81ad243d8546d51699c6d5c5ec13126a86057",
+      "skillPath": "skills/cli-anything-mermaid/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-minimax": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "48f474f28dd2abf2a3e793579c7ebf01abcb01474e7ea71cc94e8e63f7ea467a",
+      "skillPath": "skills/cli-anything-minimax/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-mubu": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "57dffb6e26500193231ea9f35f9c6cd6c4c37a8fa0a1a64c18ca7e245a0a6dad",
+      "skillPath": "skills/cli-anything-mubu/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-musescore": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "698049abc85ef6fffb557dc29deb186811f7d87a9e63baa2ca67d5ffa66ef766",
+      "skillPath": "skills/cli-anything-musescore/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-n8n": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "a0204e5579f3cc9952010c49cace73f953c367780a6f78bf37796e51ef8c414c",
+      "skillPath": "skills/cli-anything-n8n/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-notebooklm": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "323be5ecf647ef27b4888d6b4fd866e615e423f79a67b900bfea77e5423b353e",
+      "skillPath": "skills/cli-anything-notebooklm/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-novita": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "918be7a91729151cad4ce85b46a99ccce1d786e792405a816ad4fe1ae92a5267",
+      "skillPath": "skills/cli-anything-novita/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-nsight-graphics": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "4b0390ac18c4f180caa9b7d2dc2ac2c62530dfaf19116e83e646837bdce7f800",
+      "skillPath": "skills/cli-anything-nsight-graphics/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-nslogger": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "b9cbddae20723b50ca6019a3d1b17944852f31c7dc510ce7becdfdf41ad9d78b",
+      "skillPath": "skills/cli-anything-nslogger/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-obs-studio": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "4a7e4b60cbfff0190a21f65510a4ed1b4eda8085dd6a139267adf0036dfa997e",
+      "skillPath": "skills/cli-anything-obs-studio/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-obsidian": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "3419eae32b3613ec7cd502088c1ffacc2b06f65322bc8aab0a4f7d0df4058bdd",
+      "skillPath": "skills/cli-anything-obsidian/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-ollama": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "7fc3851a099c8726556d6b532a7ff2f28b802fde26a1c2d334c99061024d12bf",
+      "skillPath": "skills/cli-anything-ollama/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-openrefine": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "b5b94abf38f06e48d564e4d5f2445b000768134ad8aebb9f11f97df60a912dd7",
+      "skillPath": "skills/cli-anything-openrefine/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-openscreen": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "e2dd2923db985c7621d07da0fb38ae9391844262ea4f1b8694869d49ea72c0b8",
+      "skillPath": "skills/cli-anything-openscreen/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-pm2": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "a351033e120cca6ed64931d5e1cd1b39bffa1149561c4bdfb34b7e52bc25de6b",
+      "skillPath": "skills/cli-anything-pm2/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-qgis": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "8b3c1bd5b9f1620d06b05ed88d745507b3c85edcef9537d0e6faabe6dc2de618",
+      "skillPath": "skills/cli-anything-qgis/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-quietshrink": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "52b11e54a34338da071783e2ffcc664671dd2b8eebc3d6672ae55ee24b35c303",
+      "skillPath": "skills/cli-anything-quietshrink/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-rekordbox": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "73e1df0ca99222636db1052f89b43cf778a3dc3152f86a62e4f628413459b96b",
+      "skillPath": "skills/cli-anything-rekordbox/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-renderdoc": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "b556aed5a1d4f7e8c87627261513c7af2e3f0caa4d1ed43cf088a35b9549f6ba",
+      "skillPath": "skills/cli-anything-renderdoc/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-rms": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "07b655729ebbfc45af0bf50f20aa5b3d6a57c8d24525d6cc6096cc8dba3a567e",
+      "skillPath": "skills/cli-anything-rms/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-safari": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "94bfb2f1d28a130a6087ea7816fe8aca1cca4be9ac873ddaa2b9ac993ff0b7f2",
+      "skillPath": "skills/cli-anything-safari/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-sbox": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "6553fcd8eaf48f543ea70567b694969c04b5f3fe32b52e3443ff7c6a4f895a3f",
+      "skillPath": "skills/cli-anything-sbox/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-seaclip": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "1e3585eb29f5323a0ba46292b5cc1b158f3025b83e46852fdb28085490daddd2",
+      "skillPath": "skills/cli-anything-seaclip/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-shotcut": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "9c6e2eec78c8ee9b90c22afc549a32531bc5ac58bd0699f90e70b8aa673da202",
+      "skillPath": "skills/cli-anything-shotcut/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-siyuan": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "90a36a9c61e3e44b6d2f8b89959e3fc9cc605d75aaa4d0ba8cba53d8e5fcedc5",
+      "skillPath": "skills/cli-anything-siyuan/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-slay-the-spire-ii": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "dff3969a0bed8a447ff77f423d33748b734431243c1b73c6cecf4197be22271b",
+      "skillPath": "skills/cli-anything-slay-the-spire-ii/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-threemf": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "c4594b26dd1eeaaa9d56bf9f053335cd2dcbaa3186baaa468cfb2d3b15545fc6",
+      "skillPath": "skills/cli-anything-threemf/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-tigris": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "1047d058299cb3797e810c44a83adbb8703971cc67c14f378b4dfc8d6b87e97e",
+      "skillPath": "skills/cli-anything-tigris/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-unimol-tools": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "337ab50f3eb79b41c3f05a56f2146621cb14f3bd46f917e2ff2d26fbf04acf79",
+      "skillPath": "skills/cli-anything-unimol-tools/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-unrealinsights": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "15f30c87933b60c35f2b2f7a7968b9e9f6f1e774d6a62f4171d2350d1fdf2fd6",
+      "skillPath": "skills/cli-anything-unrealinsights/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-videocaptioner": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "5f1421fe4ede9d06c367c50bc12b1fa5ed58d7fed50c7857697e3bb8feef43d4",
+      "skillPath": "skills/cli-anything-videocaptioner/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-wavetone": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "1b9556a15853c0447ae84699e0acfa0b31022836b5ac7d7fe620e93a0992e3cf",
+      "skillPath": "skills/cli-anything-wavetone/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-web-yu-pri": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "ff0a1079b8466698be0825ba6a724ef9c3b6f8f9ae925f52de23949d6ffbcdff",
+      "skillPath": "skills/cli-anything-web-yu-pri/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-wiremock": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "b612633c4d6c363b5dda444d263bd9fcf3729e469ff0e02e410cacd1b0adc862",
+      "skillPath": "skills/cli-anything-wiremock/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-zoom": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "9439b88939bfc7c83082b1edf5e3e992f284aa61a59caaecea833f04ab2a6279",
+      "skillPath": "skills/cli-anything-zoom/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-anything-zotero": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "d13e4683a7be7a87ab41d5add66123acfd737e5593bd6832afd9024ea8f9e624",
+      "skillPath": "skills/cli-anything-zotero/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cli-hub-meta-skill": {
+      "commit": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "computedHash": "dc795a30a4e2a154c735d2e048e005018ef134378fc48556184c7eaa2eef313e",
+      "skillPath": "cli-hub-meta-skill/SKILL.md",
+      "source": "HKUDS/CLI-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "clone-site": {
+      "commit": "f01d396b64afa07870c6fc6757a35b92993791e2",
+      "computedHash": "a01670e6f9e9f61c734d13fb66298c1a05c9a36efbfd7ef7665588721fa90548",
+      "skillPath": "skills/clone-site/SKILL.md",
+      "source": "cth9191/site-clone",
+      "sourceType": "github",
+      "via": "."
+    },
+    "cloneify": {
+      "commit": "73ff7657498cb48b18e41e9ea85b820efe2c26ca",
+      "computedHash": "e542e972f8c2b90b4602b69e6d4b25a51834e854c4d7d439c3ff8e75b9f778fd",
+      "skillPath": "SKILL.md",
+      "source": "cth9191/cloneify",
+      "sourceType": "github",
+      "via": "."
+    },
+    "codex-build": {
+      "commit": "53cddc42e39346fb8c6d5d612281a3b1add14e66",
+      "computedHash": "5be1a6b7db2342380bcab3d20d66e519b88577c54f88c21fc63367d9d847e90a",
+      "skillPath": "skills/codex-build/SKILL.md",
+      "source": "chaseai-yt/claudex-loop",
+      "sourceType": "github",
+      "via": "."
+    },
+    "codex-review": {
+      "commit": "53cddc42e39346fb8c6d5d612281a3b1add14e66",
+      "computedHash": "eb4ab8ebbed98648bb1ec6d819b36697152c2d83edb0609c05ed38ed7b4d3dc2",
+      "skillPath": "skills/codex-review/SKILL.md",
+      "source": "chaseai-yt/claudex-loop",
+      "sourceType": "github",
+      "via": "."
+    },
+    "copywriter": {
+      "commit": "68c4790c35f9e7a7fc0ca17079d5fd218e577ff9",
+      "computedHash": "67e518d35a81a1e441d511ad3dce6cedb795988b7b5ec5346587e2d17d1d5d06",
+      "skillPath": "plugins/content-team/skills/copywriter/SKILL.md",
+      "source": "cth9191/content-team",
+      "sourceType": "github",
+      "via": "."
+    },
+    "creative-director": {
+      "commit": "68c4790c35f9e7a7fc0ca17079d5fd218e577ff9",
+      "computedHash": "5c8253a57a184807f3d127479167689b343932c08ecda383592117bc24817606",
+      "skillPath": "plugins/content-team/skills/creative-director/SKILL.md",
+      "source": "cth9191/content-team",
+      "sourceType": "github",
+      "via": "."
+    },
     "design-taste-frontend": {
       "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
       "computedHash": "b10eab0a9684cd09cf34c31ef04a3bf530a5f4404422f9c520d42372d670c7fc",
       "skillPath": "skills/taste-skill/SKILL.md",
       "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "dom-clone": {
+      "commit": "f01d396b64afa07870c6fc6757a35b92993791e2",
+      "computedHash": "8013b4781be50881f2572ef33533781063418f6fa4e6a75d9532ce7def500977",
+      "skillPath": "skills/dom-clone/SKILL.md",
+      "source": "cth9191/site-clone",
+      "sourceType": "github",
+      "via": "."
+    },
+    "editor": {
+      "commit": "68c4790c35f9e7a7fc0ca17079d5fd218e577ff9",
+      "computedHash": "5765b8032fe6481f4b3541d308c64d98485e47f596a1bcdaa193440218436b03",
+      "skillPath": "plugins/content-team/skills/editor/SKILL.md",
+      "source": "cth9191/content-team",
+      "sourceType": "github",
+      "via": "."
+    },
+    "fast-anything": {
+      "commit": "d67d8956cbec97640fed5a9c626e1d6790694917",
+      "computedHash": "33d1470bebbf8b5366faebc3dc8a55a91ce0358377d63e404b358517c49c73f7",
+      "skillPath": "skills/fast-anything/SKILL.md",
+      "source": "EL4CTEO/fast-anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-accessibility": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "691d3f0c516fa5aee8b23f5574c582639a9f64df013e61f7abd0e82d5bacefeb",
+      "skillPath": "harness/skills/ga-accessibility/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-animation": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "7ff99ad7cfe144a85f23775a878f75def666a1baff5079bfb5830e376f55d3c0",
+      "skillPath": "harness/skills/ga-animation/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-art-direction": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "7d1b59a4b79459d2ec1324ebb4f6ad05d0240dd50de666c4dc56e5f7c66fedf8",
+      "skillPath": "harness/skills/ga-art-direction/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-art-polish": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "dc3ab23a294232c7475c04d5644f28b9285ec57ba1a31a1d11c32f279cce5126",
+      "skillPath": "harness/skills/ga-art-polish/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-art-review": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "dd4e4b65c5bed08e1fcf3cce573a5f30f6201ab702d843869353a232432a407b",
+      "skillPath": "harness/skills/ga-art-review/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-assets": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "31ffc1d914a4560e87f2800ccec894aa50fb90286c5d4268f7f024b73e907870",
+      "skillPath": "harness/skills/ga-assets/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-audio": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "2e240a0a43b0847016843a61ded79e961ca627fa13ae1b19096f87a78b8e2f08",
+      "skillPath": "harness/skills/ga-audio/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-blind-playtest": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "dc083fe8ead5c8a5aa825710943f930ed6e97cec51810e7ba161f84990b9f1e7",
+      "skillPath": "harness/skills/ga-blind-playtest/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-build": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "2224178ec6d9320f46b836c42ead0747cbfd80c0abe0c8d30ccc1ea1147b63e6",
+      "skillPath": "harness/skills/ga-build/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-camera-feel": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "926a01fff8184b952f4c31dc7a21dec3ba068a1cd4a1bf42781405d3e711729f",
+      "skillPath": "harness/skills/ga-camera-feel/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-domain": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "4a1832890f98c74e10e42677ec52db3490567f79b8c3968d56531c9578b8a61c",
+      "skillPath": "harness/skills/ga-domain/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-economy-balance": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "204a908f84c6ba8fb6c418c1ca666d290328f3c4b20e6aeb6576b6f531d5f556",
+      "skillPath": "harness/skills/ga-economy-balance/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-engine-godot": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "5bcc7e36a94274085daa478bcdd9d7c16a30fd3b3297ea697f6058aa4ce49c9a",
+      "skillPath": "harness/skills/ga-engine-godot/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-engine-unity": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "0756ea4ebb356780c4486c5669b7b173985091539e3b0690b798766a4708b738",
+      "skillPath": "harness/skills/ga-engine-unity/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-environment": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "e11ad492008589be034fb7d12c76db2e1e1433aa74788156f306c65219e853f7",
+      "skillPath": "harness/skills/ga-environment/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-game-design": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "439d31b84f29cc70748a2837dd3920d17de440023efa8258af61bd4e61e76db7",
+      "skillPath": "harness/skills/ga-game-design/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-input-controls": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "f56fa53eaaa88680a1b97c9eed18e35a6b862b6f7e0b2a26b15bf8f7b86e542a",
+      "skillPath": "harness/skills/ga-input-controls/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-level-design": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "693030c5d09f43c4fa0b143f600e0b36409461eda07ff3b0e1915526031a7ded",
+      "skillPath": "harness/skills/ga-level-design/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-localization": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "40a24ba001d66056318267271c1c3d9e4c57d1fd364661e5a05e1037e5f72451",
+      "skillPath": "harness/skills/ga-localization/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-mod": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "5d484f3fd13c816a1eaf9867dbc1f3a6bec56f30ca7a917671708984e175eee6",
+      "skillPath": "harness/skills/ga-mod/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-multi-seat": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "08b37c3a0ff88b78eab86334672f48ba6150da9a76d862f2599bbcaeed404125",
+      "skillPath": "harness/skills/ga-multi-seat/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-narrative": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "3aa16a7fb97658846966848a181d9fe1a72cd6ed0ce43303dbdc849c78548e2e",
+      "skillPath": "harness/skills/ga-narrative/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-npc-behavior": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "b3bdb0b39c71cebab2268288dd68bace0c4457016a3d5d2d418a4b3104483b3e",
+      "skillPath": "harness/skills/ga-npc-behavior/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-performance": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "ea169227e8b572628b2c84e04fbdd20fd694c978e6fe60f827a7f0238a4a3ad8",
+      "skillPath": "harness/skills/ga-performance/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-physics-tuning": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "b379c20d2eb27a7d1d8e2da4147b8fb717cf8010ba60186e4412a860588315aa",
+      "skillPath": "harness/skills/ga-physics-tuning/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-playtest-research": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "3e64d2be10313f25ccdb86576bb0fcb2b722a4e480e74fb95c9e09dfbf466ff2",
+      "skillPath": "harness/skills/ga-playtest-research/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-procedural-content": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "e9216c0a331518d164a9d1088ca78fdcfcadd880a70a56e40b3910e6a5468cfb",
+      "skillPath": "harness/skills/ga-procedural-content/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-production": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "35bbd5fd6765156ff77147a6b7ae58e7a290df8fc847a6860814ca0a22968aab",
+      "skillPath": "harness/skills/ga-production/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-qa": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "5b840ccf893b45d011d5f427db8ed48e1553d4f9a081ba4e6087fdca8c838227",
+      "skillPath": "harness/skills/ga-qa/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-release": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "8c7860b80534ca4855f38b7fab341c5007ed1afb08ac0446e648677234820d96",
+      "skillPath": "harness/skills/ga-release/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-review": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "67c915f68d156880e286b3542e688ccefecc7be860d17bd3f9bcb3470f48277f",
+      "skillPath": "harness/skills/ga-review/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-save-progression": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "155be6a41c2197514c9a037a59e686e60e499aca2dc5ddf3e606f529125db64c",
+      "skillPath": "harness/skills/ga-save-progression/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-start": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "0f0bace853b057b9e71a319ce77e17100271c30d36e97636d12db217a7648e00",
+      "skillPath": "harness/skills/ga-start/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "ga-ux-flow": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "fa110135dbb73a22536f1c6cac94a8ae9af51aee9ae135ffc7db443a691ce820",
+      "skillPath": "harness/skills/ga-ux-flow/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "game-anything": {
+      "commit": "b426224c327e9452aed548ae1702b8efd164b75f",
+      "computedHash": "cdfce8ec2af1878d509da5c878c5819b4d427abfe347612d2c7993dbb9561bfa",
+      "skillPath": "harness/skills/game-anything/SKILL.md",
+      "source": "HKUDS/Game-Anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-admin-reports": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "46345fa2fdd01e5d12a0c4027c28e5791e32b1055af9b44da09b224e1fbb7a57",
+      "skillPath": "skills/gws-admin-reports/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-calendar": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "d429bcd005436a8eafbd6c6634d60fb3e51a3c66457c1c00e8c695420fdee0c9",
+      "skillPath": "skills/gws-calendar/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-calendar-agenda": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "fc8c836e54f12b7a2a4fe8e087b8822c2f4c1909c451f078bcda92a2bdf77d2c",
+      "skillPath": "skills/gws-calendar-agenda/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-calendar-insert": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "cfd159599d528957961b0de43e69eb5eb8e84dd2aeb3fcd95d0f8147829ae5ca",
+      "skillPath": "skills/gws-calendar-insert/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-chat": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "c4039956e9a7187d1494369958f82f209f0b639fa3e570529c2b67492b15c083",
+      "skillPath": "skills/gws-chat/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-chat-send": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "e419c8046f9810d1efee02f514a13be9d0a9d55a81cf537a6ee1229807804360",
+      "skillPath": "skills/gws-chat-send/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-classroom": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "844b362154815350da55f01ddd8391840d5e954da5a3330a36834396e8012a74",
+      "skillPath": "skills/gws-classroom/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-docs": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "14ab181de731c55979d70fb1191d67b75e796ac7aa6a9edff37b03831061574f",
+      "skillPath": "skills/gws-docs/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-docs-write": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "5a4160d02be24da879663226977d4b728199c600ba8574901346eebca0b4099a",
+      "skillPath": "skills/gws-docs-write/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-drive": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "c3c5d0d9927c97ef3f4ad9614440965d3fae6124728e74acc4b33a42f1ceb9ea",
+      "skillPath": "skills/gws-drive/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-drive-upload": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "62379de09b79f157cd654f6add56fe4eb0ffe4b6fbe7a2ccacb89f179205bb20",
+      "skillPath": "skills/gws-drive-upload/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-events": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "b54177a72d220edec47e2dd05be281980a4c107bf8950f61cd8b94bf9b7a24ec",
+      "skillPath": "skills/gws-events/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-events-renew": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "7d9b6797561dd34a97469f5eaf5a8a3474ad74beb0d6625b565be392e6b16e85",
+      "skillPath": "skills/gws-events-renew/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-events-subscribe": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "b5c0bed191faa90e80c1240cdc462d2022c27cd9ea15ff4d7c2567efcca491dd",
+      "skillPath": "skills/gws-events-subscribe/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-forms": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "27e30c392bf33e764f9016b53db3de9e294d0982d9e97194620a575785a3536f",
+      "skillPath": "skills/gws-forms/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-gmail": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "aea4c2a07360c1872eb0ab6ede403b4accd4d86983b5be5253b156ea763785b2",
+      "skillPath": "skills/gws-gmail/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-gmail-forward": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "85fa3664320841bef7a0c1e88e3e4507d992647391b87b9d5dedd890ba4ad4f4",
+      "skillPath": "skills/gws-gmail-forward/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-gmail-read": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "9eafc1ea7d953c5298e174f20c4f349200ff5ac64027868401cf4287025856a6",
+      "skillPath": "skills/gws-gmail-read/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-gmail-reply": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "dfca6a71d489b85c84cc7a13e97a6c5a56f0b7a455b9ad84be962eca03f18f4a",
+      "skillPath": "skills/gws-gmail-reply/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-gmail-reply-all": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "11eee1a359235850c77ed7033fa1481e190a67e508db2adc05410843277b19b7",
+      "skillPath": "skills/gws-gmail-reply-all/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-gmail-send": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "bed256a563e73b40ceb62d2885a7806aaa498cee7ee82d16e8a1bd8e8a4be03f",
+      "skillPath": "skills/gws-gmail-send/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-gmail-triage": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "e2ddd3192ac163644901566e91ff5da14dbab404f335d9c890accda742b03002",
+      "skillPath": "skills/gws-gmail-triage/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-gmail-watch": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "4f674d57d3b8bc4512efe7861c15265e23aa8537e56dabd60a5767f298f39fd9",
+      "skillPath": "skills/gws-gmail-watch/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-keep": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "a4eef73faa199cdb77a77bc6c4fb0cbdf46d6aad63cddb72084b10afa225eee5",
+      "skillPath": "skills/gws-keep/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-meet": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "365be53e6bfe628d17bb6a9c124c4ac10056c88e11c1b5db85c8d4c99250e04e",
+      "skillPath": "skills/gws-meet/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-modelarmor": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "46494a71c9084c5a6aea934234bef4c9df495ab470840ec2994d1230dc8f9fb1",
+      "skillPath": "skills/gws-modelarmor/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-modelarmor-create-template": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "c141764e3e8f6fd937c4628bbcb95a1178c767290200359e993f9b42a940bc46",
+      "skillPath": "skills/gws-modelarmor-create-template/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-modelarmor-sanitize-prompt": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "34a243174cf84ac2a8fbf37442fdd51ddb7dd5bccd01db1a3e0063b6776c547a",
+      "skillPath": "skills/gws-modelarmor-sanitize-prompt/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-modelarmor-sanitize-response": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "3320460089919d08cfcbe5dbbcc5779c28bbe9b06a5fc2bfdb2fe839006c67c1",
+      "skillPath": "skills/gws-modelarmor-sanitize-response/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-people": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "c48986675edb76f2e23d64a6aa36111710d1cef27598c2428ffd35c3caa1b421",
+      "skillPath": "skills/gws-people/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-script": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "c4c69dd4987a0150510f21dfd21e980f4f6ffc881ab462e5f499c478f9beb62d",
+      "skillPath": "skills/gws-script/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-script-push": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "08129942cad5094d0972a5024e8c4d4233faf57a6d18c72e1e0101e8676a9cdc",
+      "skillPath": "skills/gws-script-push/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-shared": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "0aa572df2db7cbc6fc6beff4e00e216d4361cae7821c45d12202031852f9c7a4",
+      "skillPath": "skills/gws-shared/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-sheets": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "0b02ad980f288af63f37d7d0c36435ec28643513a782b286e434554a0097270f",
+      "skillPath": "skills/gws-sheets/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-sheets-append": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "41d2e88b78d2929b86dc4add2bf2006b5e19a0101fef9a4762dd9de8d95527eb",
+      "skillPath": "skills/gws-sheets-append/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-sheets-read": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "1b2a771e85821811533c20f3631d693ad7377b07b80c2db929c18d802e8589a0",
+      "skillPath": "skills/gws-sheets-read/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-slides": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "1f4ac15d11a956e3b331c81ce518c9b471cefb19a15f40ec387593374b514d51",
+      "skillPath": "skills/gws-slides/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-tasks": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "6651ce0e653c48290d3c3f10a807841072ec46a5db3af5b7b5b4606e4a491777",
+      "skillPath": "skills/gws-tasks/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-workflow": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "c276d6e0a02a0325e4c6d8e07350685b5bff96f777ef3742c315e0f14e40ca94",
+      "skillPath": "skills/gws-workflow/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-workflow-email-to-task": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "bd51c6974429ad242c2cc86bf47eee4c9bc797cda5534b28cd53fbef8b9f0d3c",
+      "skillPath": "skills/gws-workflow-email-to-task/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-workflow-file-announce": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "7eecad82c41fbff518b670915c822de3ad512ec28c9d8a252a3154afb3f52c14",
+      "skillPath": "skills/gws-workflow-file-announce/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-workflow-meeting-prep": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "009f54e8b788b173be75b2878f74c0c1513c01d13aadb3023b80097eef183daa",
+      "skillPath": "skills/gws-workflow-meeting-prep/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-workflow-standup-report": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "1fb1179a415a0d9647ea636dc169b8dbbc3ec394841b34f6d4682efe40d43990",
+      "skillPath": "skills/gws-workflow-standup-report/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "gws-workflow-weekly-digest": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "9417651912a87517427ad287fdd6d1176f816d52ffebf590daea2dcf6e0cfc00",
+      "skillPath": "skills/gws-workflow-weekly-digest/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "hallmark": {
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "computedHash": "e5d4ee5cf0af2dcc81a23ef49b587fbfd71236ff9f9df9da12d3bf347e26e572",
+      "skillPath": "skills/hallmark/SKILL.md",
+      "source": "Nutlope/hallmark",
+      "sourceType": "github",
+      "via": "."
+    },
+    "jury": {
+      "commit": "9532295aa6e02a84225c5f41dcbe81386e8e1ca6",
+      "computedHash": "1931964a5c1b9191e054fa3b252d346618d8beb93ca622d1c14fd85c450fe5a7",
+      "skillPath": "jury/SKILL.md",
+      "source": "juliobsz/skills",
       "sourceType": "github",
       "via": "."
     },
@@ -16,11 +1344,467 @@
       "sourceType": "github",
       "via": "."
     },
+    "make": {
+      "commit": "68c4790c35f9e7a7fc0ca17079d5fd218e577ff9",
+      "computedHash": "f4c92b5325179ddc156b4c29e3a8b45fd26c4e7ef37b1edbf49d68696a6ebd93",
+      "skillPath": "plugins/content-team/skills/make/SKILL.md",
+      "source": "cth9191/content-team",
+      "sourceType": "github",
+      "via": "."
+    },
+    "opencli-adapter-author": {
+      "commit": "249b403e4ba5f3fd899fa94f8571237e4b9afcbf",
+      "computedHash": "fd1405fe97b85090cb8b6801cdd36b4db16f4376c6c0f8cc7e7bcb7981a85737",
+      "skillPath": "skills/opencli-adapter-author/SKILL.md",
+      "source": "jackwener/OpenCLI",
+      "sourceType": "github",
+      "via": "."
+    },
+    "opencli-autofix": {
+      "commit": "249b403e4ba5f3fd899fa94f8571237e4b9afcbf",
+      "computedHash": "aee840a5ef0cd4b1dc0fa398227c35ecf65da05da1aacdfd8b7529d036007321",
+      "skillPath": "skills/opencli-autofix/SKILL.md",
+      "source": "jackwener/OpenCLI",
+      "sourceType": "github",
+      "via": "."
+    },
+    "opencli-browser": {
+      "commit": "249b403e4ba5f3fd899fa94f8571237e4b9afcbf",
+      "computedHash": "4be8610c331e4af6be441e18a30a26d63746b8a1330109ee6640ff175d516999",
+      "skillPath": "skills/opencli-browser/SKILL.md",
+      "source": "jackwener/OpenCLI",
+      "sourceType": "github",
+      "via": "."
+    },
+    "opencli-usage": {
+      "commit": "249b403e4ba5f3fd899fa94f8571237e4b9afcbf",
+      "computedHash": "c3f5e1e59ba1b4cb54d5b8fcafae24d539e37986ef342cdab6dcf7abc857bc01",
+      "skillPath": "skills/opencli-usage/SKILL.md",
+      "source": "jackwener/OpenCLI",
+      "sourceType": "github",
+      "via": "."
+    },
     "papercraft": {
       "commit": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
       "computedHash": "0f9cda0c6b2456fe0d9e063134800acdc0bef305e3fd297182414da2156606dc",
       "skillPath": "skills/papercraft/SKILL.md",
       "source": "xikhar/papercraft",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-content-creator": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "9abc1eb0f433e841f1c25024cadd00224aa99a9daa1a357806452789116c7638",
+      "skillPath": "skills/persona-content-creator/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-customer-support": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "467c16b1f632cef325bfc400e19a588fd249498dbba2ca617a123c246b842256",
+      "skillPath": "skills/persona-customer-support/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-event-coordinator": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "cbcc13ab41ae55fedf8ce0e78a7e0b9959b8c74dd8bf96fba63b750af849b0f3",
+      "skillPath": "skills/persona-event-coordinator/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-exec-assistant": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "d5f888db54f4169216a969f2f0a32c6439ac85b560bfc9c01fb8077583095b68",
+      "skillPath": "skills/persona-exec-assistant/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-hr-coordinator": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "ba4e52da5a17d705c9f250015357b9e70d6496d4c0ae057cb2af644dbdd1940a",
+      "skillPath": "skills/persona-hr-coordinator/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-it-admin": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "6dd16f78ce4ecc29c449c990757a16ff70ee67498b97d3785bb13408b6e93cbb",
+      "skillPath": "skills/persona-it-admin/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-project-manager": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "17abdd24435db2a5fd74d2b9c601588338e684886dc1ad39f77828952ec243ac",
+      "skillPath": "skills/persona-project-manager/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-researcher": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "e87d5c1d9b977db83b818f7dd8a1d2bec95ade562383bb7f694a17e0c5eb2aea",
+      "skillPath": "skills/persona-researcher/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-sales-ops": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "d5bbb4a8b3998a41190e49b8e79973219ec1af7c7fecd3d67cb723e032191622",
+      "skillPath": "skills/persona-sales-ops/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "persona-team-lead": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "25f6a67a483ab4c1c02bb28cf0cb4adfd3fb0cb24859003e8a9ad18bb072a94b",
+      "skillPath": "skills/persona-team-lead/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-backup-sheet-as-csv": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "3abff3f94ff991ffc8079cdfba3a16e00bffb0591648eef642f6c7154072e541",
+      "skillPath": "skills/recipe-backup-sheet-as-csv/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-batch-invite-to-event": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "32499e99bb1404cad2f3b36d5463fcc5eb504366ca82c0b9f1b1f5fdd4a82a4f",
+      "skillPath": "skills/recipe-batch-invite-to-event/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-block-focus-time": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "dd81faf22030c12a0bb4f65b52635b06fc6619b39441b82feaf90576f73236fa",
+      "skillPath": "skills/recipe-block-focus-time/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-bulk-download-folder": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "846a7a75fdf580400cfd667f3b27aafa2d4c6d03dcdd6f3e525cbcf25f0d1548",
+      "skillPath": "skills/recipe-bulk-download-folder/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-collect-form-responses": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "491aa58117757f8c17a3bb6c660cdf8d32f13494a229fe864dd4d06ab608c464",
+      "skillPath": "skills/recipe-collect-form-responses/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-compare-sheet-tabs": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "b5b68df1fc468afeb5843087e5682242240992efc74c41594a60dd475c41303c",
+      "skillPath": "skills/recipe-compare-sheet-tabs/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-copy-sheet-for-new-month": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "af3562b9bd9c461e7b31d4da893a001578f0f3ffa4805deaf651bb6edd6b619c",
+      "skillPath": "skills/recipe-copy-sheet-for-new-month/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-classroom-course": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "1bd5ac7c0c7b15c4f9c53974b2aa52af578565cc2f94d1b531bcfb41810bd18a",
+      "skillPath": "skills/recipe-create-classroom-course/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-doc-from-template": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "f7c9ed810b40a325d77c0265d2c99e15ce3f5dfc999386b2146f32900a6742d5",
+      "skillPath": "skills/recipe-create-doc-from-template/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-events-from-sheet": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "89b9fc72ceb82036bb4fa4ca5093f516155306a9bd1166bfde276610386c0f83",
+      "skillPath": "skills/recipe-create-events-from-sheet/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-expense-tracker": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "feaf4dc21bb55e6d51d1d7b469ebc16269205340914190fe3114e764ce73a109",
+      "skillPath": "skills/recipe-create-expense-tracker/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-feedback-form": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "bec36d6ce770d57465eed89227249504144d0f923f47166d62b12fac0da63167",
+      "skillPath": "skills/recipe-create-feedback-form/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-gmail-filter": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "150aa314290f033f182e5e657debee23ad0c59b66a8b28ab2acb68c034e1799f",
+      "skillPath": "skills/recipe-create-gmail-filter/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-meet-space": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "83f3457987007f8b222280a327c5c63e19e8082b71cd53817adbf02ead9b058a",
+      "skillPath": "skills/recipe-create-meet-space/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-presentation": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "4d265d7fe0f90e6144a441a8aacf49f18854f21445d36366289cf271682b1e04",
+      "skillPath": "skills/recipe-create-presentation/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-shared-drive": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "58cc4f42d23ce5448ffdd633a7a7221a09446b3bf5b275877f8d95035b620722",
+      "skillPath": "skills/recipe-create-shared-drive/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-task-list": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "01592e681fd8b19dff8fb3b0e81fb3a0ab89cd44e109c8f8a5e9090dc62e986a",
+      "skillPath": "skills/recipe-create-task-list/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-create-vacation-responder": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "ee29f4ebf32f5e539d75fce8a43723ff96e2b5eea38c8d05b10daa41ce495fed",
+      "skillPath": "skills/recipe-create-vacation-responder/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-draft-email-from-doc": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "afbcedb877b59944ee7306841189d656b3b7a4d58bd83f8c989b48399b6c35b7",
+      "skillPath": "skills/recipe-draft-email-from-doc/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-email-drive-link": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "d08675e00c1b68f00e8ff01608bd79f5375c9c188b52ee7e40abdf7f59ce8e13",
+      "skillPath": "skills/recipe-email-drive-link/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-find-free-time": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "c3c1ae92733a02dbb10542f06f1601ed4127c9ccc3f29dcba52710f52f912fbd",
+      "skillPath": "skills/recipe-find-free-time/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-find-large-files": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "38e55db7a6e10e71731d98d78da850381f26b15731460af8988df8b0a596ffe3",
+      "skillPath": "skills/recipe-find-large-files/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-forward-labeled-emails": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "ba4a5f252623a11955356df4e37e143dc4889c9e1fddc9e032c0ba7223eced0d",
+      "skillPath": "skills/recipe-forward-labeled-emails/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-generate-report-from-sheet": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "535c0248b4b358d9d199e6fb904f1ca29dae5cac44ad1d22f8dbaa4bf84c5560",
+      "skillPath": "skills/recipe-generate-report-from-sheet/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-label-and-archive-emails": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "d8fb5c0336e214c60b5f915505cd6bda8691d3419310eceb8e574321a6cc90f9",
+      "skillPath": "skills/recipe-label-and-archive-emails/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-log-deal-update": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "1dcc1c0a6644aadf039c33cc8292d6c9ba46e0b1fe8c2686365dbc5e093f67d3",
+      "skillPath": "skills/recipe-log-deal-update/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-organize-drive-folder": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "de991cb25e8f28b10e66a68aff565be18047064490699c28eee7562ffb3d98c2",
+      "skillPath": "skills/recipe-organize-drive-folder/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-plan-weekly-schedule": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "3601b4ca2c04b865742d0bef53de9f2724a54d0319c2b09ac382f073ea02ab3b",
+      "skillPath": "skills/recipe-plan-weekly-schedule/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-post-mortem-setup": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "5058050689e39c2a885ea05339cd52f16113cb22ecc36f0770dc9c5d2cd21169",
+      "skillPath": "skills/recipe-post-mortem-setup/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-reschedule-meeting": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "9ffeec485140f687008a1af5483b4ebdde0c4c2b96c1b4657ce409f5a11aee70",
+      "skillPath": "skills/recipe-reschedule-meeting/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-review-meet-participants": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "9482871873e6617ef34a98e29371400ad6663cd129273f075eb89633584111a9",
+      "skillPath": "skills/recipe-review-meet-participants/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-review-overdue-tasks": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "42ed16cfdd06c7c3c83766d56ff97edd7ed87e84a8e0a0c2542afc89b9e12d25",
+      "skillPath": "skills/recipe-review-overdue-tasks/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-save-email-attachments": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "3c2f24324ec972a62ae89a99d3208566af39ea607d08ed037088b8ec0c7b33d0",
+      "skillPath": "skills/recipe-save-email-attachments/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-save-email-to-doc": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "33e5883c5e3f61a2ca05745462ce9d3e315e33486875cf3f6e4838e9d36dec6e",
+      "skillPath": "skills/recipe-save-email-to-doc/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-schedule-recurring-event": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "b1fdc065e42e8785d5c36cc01513ed44e99525ba738848b3fa19d4da8c54e4cf",
+      "skillPath": "skills/recipe-schedule-recurring-event/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-send-team-announcement": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "e3d17eae6f57854e97e5a1df6295a61545f5fd2d0f4e01550e0c3e62512b98fd",
+      "skillPath": "skills/recipe-send-team-announcement/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-share-doc-and-notify": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "68685635ec4ee1f64326f5eaa4bc5e8c63af043fa426396954573462593e0d98",
+      "skillPath": "skills/recipe-share-doc-and-notify/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-share-event-materials": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "5f01ec5ebf39511fbd9214db930cf1fd9469ea473d7e295ebff82c4b040056b9",
+      "skillPath": "skills/recipe-share-event-materials/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-share-folder-with-team": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "4b9a544e8273cb8f4b6167899d184915ac58f38b48e08bd65acf9c93fc1c6787",
+      "skillPath": "skills/recipe-share-folder-with-team/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-sync-contacts-to-sheet": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "35e79bc32e99772843217926c31080c39013fa0b5bb00b523b4937f72bf6b6c7",
+      "skillPath": "skills/recipe-sync-contacts-to-sheet/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "recipe-watch-drive-changes": {
+      "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "computedHash": "da50e59c434baeb901a6341359116c51c6217237296a3cdfff3d9bfeb8c5a2b3",
+      "skillPath": "skills/recipe-watch-drive-changes/SKILL.md",
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "via": "."
+    },
+    "remix-site": {
+      "commit": "f01d396b64afa07870c6fc6757a35b92993791e2",
+      "computedHash": "850aa85affad3d0424bf090a185c1cfd190b70f336fd86965a8f00db016769e9",
+      "skillPath": "skills/remix-site/SKILL.md",
+      "source": "cth9191/site-clone",
       "sourceType": "github",
       "via": "."
     },
@@ -133,6 +1917,142 @@
       "computedHash": "66fa41fe8d56f3ebf5bd0edc5933e87f73df19d09d12d063bd35193bc4336fa7",
       "skillPath": "skills/remotion-upgrade/SKILL.md",
       "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-architect": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "b22c7752870e96bd05801f85248f323b53f9c85e7efd010c72699bfa9f0bfa00",
+      "skillPath": "replica-architect/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-backend": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "c7aaf489062f7eeea7aeb9711ad2a95a48cd20077166cbf8f19a76d4461b5685",
+      "skillPath": "replica-backend/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-brand": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "a85c9a1640824f6acde7abcb6017701be4604d17fa0ede7895fb6bc90260a8ba",
+      "skillPath": "replica-brand/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-build": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "2e7aa6c6e9c7142c153e86725a4d4d3c93cc96e2807ab011a4c37dffcb558a2d",
+      "skillPath": "replica-build/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-deploy": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "7a54eb7a2edb1ddb8da6bc4c33326f56559b221f7b742a2a5b850168117be8ad",
+      "skillPath": "replica-deploy/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-design": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "c0651070059f16cde5b0abb960dea3f987de8ac8bece280baa167afa0addf06d",
+      "skillPath": "replica-design/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-diff": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "cbfbf3e32f36c03422f7d361903218637558e5fa738dd400ed98ec30387ab67f",
+      "skillPath": "replica-diff/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-entrepreneur": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "ee97952f5e72674cc32d5cd8bb85c307606ab3082d4efa5a3cef5a8751d9dbdd",
+      "skillPath": "replica-entrepreneur/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-launch": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "7e5b403610907db5be579a15e48f0d63ecdbd922ea2c951a58ec84e0b45ef1a6",
+      "skillPath": "replica-launch/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-recon": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "43368432d335e4185c9f3b36399c8da15762bdc36b71aa875f8bb5d24514f06c",
+      "skillPath": "replica-recon/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "replica-test": {
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "computedHash": "7758b962a73793b4ce497a27267b22abd887f7fa695336ffaac13e8e037430ec",
+      "skillPath": "replica-test/SKILL.md",
+      "source": "Jakeschincariol/replica-skill",
+      "sourceType": "github",
+      "via": "."
+    },
+    "research": {
+      "commit": "68c4790c35f9e7a7fc0ca17079d5fd218e577ff9",
+      "computedHash": "6605c83af9f44188875a17b1fd175d32c3721d9c93b560fbc4e55e5641840d8c",
+      "skillPath": "plugins/content-team/skills/research/SKILL.md",
+      "source": "cth9191/content-team",
+      "sourceType": "github",
+      "via": "."
+    },
+    "rust-anything": {
+      "commit": "2799c776556125f4a4e14a3d27cfa318751fce8b",
+      "computedHash": "a488b4e6be7ae48aee4af31f5bc428215c36730ce00025e1b2810945b2ca0594",
+      "skillPath": "skills/rust-anything/SKILL.md",
+      "source": "erkamyaman/rust-anything",
+      "sourceType": "github",
+      "via": "."
+    },
+    "scroll-world": {
+      "commit": "ab91586599f784bc0b9d803a4c96ee25ffdf9eb6",
+      "computedHash": "e82ad07d0a8da714146d9628a66ffbc38269e83c4a12b131d7abda7794975b1e",
+      "skillPath": "plugins/scroll-world/skills/scroll-world/SKILL.md",
+      "source": "cth9191/scroll-world",
+      "sourceType": "github",
+      "via": "."
+    },
+    "setup": {
+      "commit": "68c4790c35f9e7a7fc0ca17079d5fd218e577ff9",
+      "computedHash": "eeefdfddefd5beb025247eeca0e0c5064a95a89df80f4a3a52a53c8b6db26f12",
+      "skillPath": "plugins/content-team/skills/setup/SKILL.md",
+      "source": "cth9191/content-team",
+      "sourceType": "github",
+      "via": "."
+    },
+    "shader-extract": {
+      "commit": "f01d396b64afa07870c6fc6757a35b92993791e2",
+      "computedHash": "f0aa9ec16d9202972e592e8f77cbd38a8676f09371e36c426dc05271f739082c",
+      "skillPath": "skills/shader-extract/SKILL.md",
+      "source": "cth9191/site-clone",
+      "sourceType": "github",
+      "via": "."
+    },
+    "smart-search": {
+      "commit": "249b403e4ba5f3fd899fa94f8571237e4b9afcbf",
+      "computedHash": "32fc8fa049c2b4f199c8d600518e3d03dd1131b1d1b5635f23c9e00b2e088ff2",
+      "skillPath": "skills/smart-search/SKILL.md",
+      "source": "jackwener/OpenCLI",
       "sourceType": "github",
       "via": "."
     }
