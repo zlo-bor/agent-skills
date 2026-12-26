@@ -2055,6 +2055,14 @@
       "source": "jackwener/OpenCLI",
       "sourceType": "github",
       "via": "."
+    },
+    "tripo-studio-mcp": {
+      "commit": "8f3e69a631a47b9ff9b9b80918e7af49536d7519",
+      "computedHash": "d4c92096ff18b3c9d6c432e48224994d68abfd3219ebb290efeb7202f8a03789",
+      "skillPath": "skills/tripo-studio-mcp/SKILL.md",
+      "source": "Tripo-Developer/Tripo-Studio-MCP",
+      "sourceType": "github",
+      "via": "."
     }
   },
   "version": 2
