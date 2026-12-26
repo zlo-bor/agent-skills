@@ -1328,6 +1328,110 @@
       "sourceType": "github",
       "via": "."
     },
+    "humanoit": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "24db5f3b1a2531d8666ee5136d744e696bb99079f6b9ec3df2c6f2ef83c4efe8",
+      "skillPath": "mcp/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-anime": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "56d0def447fe9226347a1a44db6d14d333886c588b4afaeb499e791d943f6914",
+      "skillPath": "skills/humanoit-anime/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-body": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "85b16886592738e89b8e8551cf8c95d206866da8af9d2a25d56096ae4d835420",
+      "skillPath": "skills/humanoit-body/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-clothing": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "633534fc7bc896f870ca36bbfe29530c4410a6039ce93cfa4132b11eb45ebccc",
+      "skillPath": "skills/humanoit-clothing/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-face": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "5febf40ed0949999e344df6a7799dfef1ae113b1947d203ec3daa8fdecc5573a",
+      "skillPath": "skills/humanoit-face/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-feet": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "6fcc1db1ccad8a99f4788f71db7720888e4b2fa326a48f264fc54f84650172cd",
+      "skillPath": "skills/humanoit-feet/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-fitting": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "335d86013705465f0698f66e2ad6d3e4ac039175b789dd5d652ec11f7720e8ea",
+      "skillPath": "skills/humanoit-fitting/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-hair": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "80bf521e2241d5e7481b9fed31d1a3a18c174a7676ef5a72880f73d567b879d2",
+      "skillPath": "skills/humanoit-hair/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-hands": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "3b80ba7efb993f4bbf3d0195d1830399d7180d6ee49667dae532b383813ffd4b",
+      "skillPath": "skills/humanoit-hands/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-smoothing": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "1d26ce0316630710d5e52e24b9d75169c87401654fc6b4d53eb05af92edbcbcc",
+      "skillPath": "skills/humanoit-smoothing/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-stylization": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "e5554b5fbc1fb85a85e4806b22b8f82f0f54515226a0a05c6e06c306068fccfa",
+      "skillPath": "skills/humanoit-stylization/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-tripo": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "ececfbde120d8e3bcf97b66d74d7f5abf426533c648edbd5828f144d592d3914",
+      "skillPath": "skills/humanoit-tripo/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
+    "humanoit-wizard": {
+      "commit": "31ebd492d41543327421d4ff33850549b15a675b",
+      "computedHash": "97030795a14ff0d16c11ec05280afa1b076ec6f53763b59fb3211223111c0a16",
+      "skillPath": "skills/humanoit-wizard/SKILL.md",
+      "source": "azakhary/humanoit",
+      "sourceType": "github",
+      "via": "."
+    },
     "jury": {
       "commit": "9532295aa6e02a84225c5f41dcbe81386e8e1ca6",
       "computedHash": "1931964a5c1b9191e054fa3b252d346618d8beb93ca622d1c14fd85c450fe5a7",
